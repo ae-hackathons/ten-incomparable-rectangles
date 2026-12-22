@@ -4,6 +4,9 @@ Entry in the AE Astra 6.3 math hackathon, December 2026. Author: Stijn Servaes, 
 
 Write-up: [`writeup.pdf`](writeup.pdf)
 
+Video: [watch in the browser](https://ae-hackathons.github.io/ten-incomparable-rectangles/) (2:42, with captions; file
+[`video/video.mp4`](video/video.mp4), subtitles [`video/video.srt`](video/video.srt))
+
 An n x n square can be cut into exactly ten pairwise incomparable integer rectangles (no piece fits inside another,
 sides parallel, quarter turns allowed) if and only if n >= 29, and I prove both directions in Lean 4 as
 `AstraSquares.ten_tiles_exactly : TenTilesExactly`. For nine rectangles the answer is n >= 28: the squares of side 28
