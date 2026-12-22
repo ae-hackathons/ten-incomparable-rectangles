@@ -1,0 +1,16 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j",
+    "1",
+    "-M",
+    "11000",
+    "-o",
+    ".lake/build/lib/lean/AstraSquares/Audit.olean",
+    "AstraSquares/Audit.lean"
+  ],
+  "seconds": 48.6146607499104,
+  "status": 0
+}

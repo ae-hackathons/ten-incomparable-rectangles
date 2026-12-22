@@ -1,0 +1,39 @@
+{
+  "name": "k7-30",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "30",
+    "30",
+    "--seconds",
+    "180",
+    "--exactly-k",
+    "7"
+  ],
+  "rc": 3,
+  "seconds": 180.20162470801733,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        30,
+        30,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 353804288,
+      "tilings": 0,
+      "volume_prunes": 123871073,
+      "shape_sets": 0,
+      "seconds": 180.015269,
+      "nodes_per_second": 1965412.66,
+      "status": "incomplete"
+    }
+  ]
+}

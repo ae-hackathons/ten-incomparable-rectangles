@@ -1,0 +1,42 @@
+{
+  "name": "k9-28",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "28",
+    "28",
+    "--shape-set-first",
+    "--seconds",
+    "90",
+    "--exactly-k",
+    "9"
+  ],
+  "rc": 3,
+  "seconds": 90.002501,
+  "timing_kind": "search monotonic time",
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        28,
+        28,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 128847872,
+      "tilings": 0,
+      "volume_prunes": 0,
+      "shape_sets": 15901,
+      "seconds": 90.002501,
+      "nodes_per_second": 1431603.24,
+      "status": "incomplete"
+    }
+  ],
+  "provenance": "reconstructed from archived command and stderr"
+}

@@ -1,0 +1,19 @@
+family base n0 = 34 ; witnesses for [29, 30, 31, 32, 33]
+family: pass 972 fail 0 []
+witness 29 PASS [(1, 25), (2, 20), (3, 19), (4, 18), (5, 17), (6, 16), (7, 15), (8, 14), (9, 13), (11, 12)]
+witness 30 PASS [(1, 26), (2, 21), (3, 20), (4, 19), (5, 18), (6, 17), (7, 16), (8, 15), (10, 14), (11, 12)]
+witness 31 PASS [(1, 27), (2, 22), (3, 21), (4, 19), (5, 18), (6, 17), (8, 16), (9, 15), (10, 14), (12, 13)]
+witness 32 PASS [(1, 28), (2, 23), (3, 22), (4, 20), (5, 19), (6, 18), (8, 17), (9, 16), (11, 15), (12, 13)]
+witness 33 PASS [(1, 28), (2, 23), (3, 21), (5, 20), (6, 19), (7, 18), (8, 17), (9, 16), (10, 15), (13, 14)]
+order type of x-edges constant on t>=1: True ; y-edges: True
+incomparable for all t >= 0 (sufficient test): True
+  sorted (short, long) as (const, slope): ((10, 1), (13, 1))
+  sorted (short, long) as (const, slope): ((8, 0), (20, 1))
+  sorted (short, long) as (const, slope): ((3, 0), (29, 1))
+  sorted (short, long) as (const, slope): ((2, 0), (33, 1))
+  sorted (short, long) as (const, slope): ((6, 0), (22, 1))
+  sorted (short, long) as (const, slope): ((5, 0), (26, 1))
+  sorted (short, long) as (const, slope): ((9, 0), (18, 1))
+  sorted (short, long) as (const, slope): ((4, 0), (27, 1))
+  sorted (short, long) as (const, slope): ((1, 0), (34, 1))
+  sorted (short, long) as (const, slope): ((7, 0), (21, 1))

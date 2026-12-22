@@ -1,0 +1,43 @@
+{
+  "name": "full13x22-incomp-all",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "13",
+    "22",
+    "--exactly-k",
+    "7",
+    "--no-prune",
+    "all",
+    "--seconds",
+    "120"
+  ],
+  "rc": 0,
+  "seconds": 1.8079821248538792,
+  "counts": {
+    "7": 4
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        13,
+        22,
+        1
+      ],
+      "symmetry": 0,
+      "volume_prune": 0,
+      "fit_prune": 0,
+      "mutant": 0,
+      "nodes": 2775481,
+      "tilings": 4,
+      "volume_prunes": 0,
+      "shape_sets": 0,
+      "seconds": 1.508465,
+      "nodes_per_second": 1839937.29,
+      "status": "done"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+nice: setpriority: Operation not permitted
+libc++abi: terminating due to uncaught exception of type lean::memory_exception: excessive memory consumption detected at 'interpreter' (potential solution: increase memory consumption threshold)
+      269.40 real        15.30 user         4.02 sys
+time: sysctl kern.clockrate: Operation not permitted

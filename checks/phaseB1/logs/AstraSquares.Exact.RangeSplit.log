@@ -1,0 +1,4 @@
+'AstraSquares.Exact.AnchorState.false_of_rangeFalse_len' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.AnchorState.rangeFalse_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.AnchorState.rangeFalse_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.AnchorState.false_of_rangeFalse' depends on axioms: [propext, Classical.choice, Quot.sound]

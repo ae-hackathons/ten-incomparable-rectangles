@@ -1,0 +1,18 @@
+        5.04 real         1.28 user         2.99 sys
+          3468591104  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              214197  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+                6818  involuntary context switches
+           207830177  instructions retired
+           105292184  cycles elapsed
+            10191448  peak memory footprint

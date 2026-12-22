@@ -1,0 +1,33 @@
+def AstraSquares.TenTilesFrom29 : Prop :=
+∀ (n : ℕ), 29 ≤ n → ∃ T, AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+def AstraSquares.TenTilesFrom29 : Prop :=
+∀ (n : ℕ),
+  29 ≤ n →
+    ∃ (T : Finset AstraMath.Incomparable.Box), AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+AstraSquares.ten_tiles_from_29 : ∀ (n : ℕ),
+  29 ≤ n →
+    ∃ (T : Finset AstraMath.Incomparable.Box), AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+'AstraSquares.ten_fits_flat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenFamily_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenFamily_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenFamily_incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenFamily_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenFamily_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness29_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness29_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness30_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness30_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness31_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness31_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness32_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness32_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness33_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenWitness33_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.ten_tiles_from_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenTilesFrom29_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+sampled_peak_footprint_mb=537
+        5.12 real         1.16 user         3.04 sys
+          3463872512  maximum resident set size
+           591223552  peak memory footprint

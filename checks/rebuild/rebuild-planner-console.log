@@ -1,0 +1,9 @@
+869 modules in the closure of AstraSquares.TenExactly
+869 modules in the closure of AstraSquares.TenExactly
+resume: 429 modules already rebuilt in ~/data/astra-math/rebuild-ten-planner
+built 869, failed 0
+def AstraSquares.TenTilesExactly : Prop :=
+∀ (n : ℕ), (∃ T, AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10) ↔ 29 ≤ n
+AstraSquares.ten_tiles_exactly : AstraSquares.TenTilesExactly
+'AstraSquares.ten_tiles_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+

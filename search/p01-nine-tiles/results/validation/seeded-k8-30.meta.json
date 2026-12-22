@@ -1,0 +1,44 @@
+{
+  "name": "seeded-k8-30",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "30",
+    "30",
+    "--exactly-k",
+    "8",
+    "--first",
+    "--prefix-file",
+    "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p01-nine-tiles/results/validation/seeded-k8-30-seed.json",
+    "--seconds",
+    "60"
+  ],
+  "rc": 0,
+  "seconds": 0.3007263750769198,
+  "counts": {
+    "8": 1
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        30,
+        30,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 69127,
+      "tilings": 1,
+      "volume_prunes": 34393,
+      "shape_sets": 0,
+      "seconds": 0.198354,
+      "nodes_per_second": 348503.18,
+      "status": "first"
+    }
+  ]
+}

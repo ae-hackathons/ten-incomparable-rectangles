@@ -1,0 +1,8 @@
+import AstraSquares.Exact.Pack28.S95Defs
+namespace AstraSquares.Exact
+open AstraMath.Incomparable
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+theorem p28s95_18_r2_7 : p28s95_18.rangeFalse ![28,28,1] 9 2 7 = true := by decide +kernel
+theorem p28s95_18_r7_14 : p28s95_18.rangeFalse ![28,28,1] 9 7 14 = true := by decide +kernel
+end AstraSquares.Exact

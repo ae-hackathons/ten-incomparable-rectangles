@@ -1,0 +1,7 @@
+'AstraSquares.ten_tiles_from_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenTilesFrom29_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+sampled_peak_footprint_mb=549
+        4.97 real         1.18 user         2.98 sys
+          3471130624  maximum resident set size
+           594647784  peak memory footprint

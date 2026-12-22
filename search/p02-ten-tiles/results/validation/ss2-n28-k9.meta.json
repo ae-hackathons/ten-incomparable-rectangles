@@ -1,0 +1,49 @@
+{
+  "command": [
+    "taskpolicy",
+    "-b",
+    "nice",
+    "-n",
+    "15",
+    "src/structsearch2",
+    "28",
+    "9",
+    "11",
+    "1,2,3,4,5,6,7,8"
+  ],
+  "binary_sha256": "80b2ce2450831aec2b2902c1d0204ecc1d0dcd6d3b06129db06d48435d54339e",
+  "cap_seconds": 300,
+  "started_utc": "2026-12-21T05:18:37.612654+00:00",
+  "elapsed_seconds": 14.52767033316195,
+  "status": 0,
+  "tilings_by_piece_count": {
+    "9": 48
+  },
+  "summaries": [
+    {
+      "type": "summary",
+      "program": "structsearch2",
+      "run_prune": 1,
+      "n": 28,
+      "central": [
+        9,
+        11
+      ],
+      "shorts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nodes": 36592587,
+      "solutions": 48,
+      "seconds": 14.085,
+      "complete": true,
+      "timed_out": false
+    }
+  ]
+}

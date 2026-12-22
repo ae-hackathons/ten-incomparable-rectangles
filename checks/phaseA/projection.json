@@ -1,0 +1,126 @@
+{
+  "calibration": {
+    "28": {
+      "modules": [
+        "AstraSquares.Exact.Probe28"
+      ],
+      "c_nodes": 3448,
+      "cpu_seconds": 15.016632,
+      "elapsed_seconds": 142.98073633294553,
+      "cpu_seconds_per_c_node": 0.004355171693735498,
+      "elapsed_seconds_per_c_node": 0.041467730955030604,
+      "longest_shard_elapsed": 142.98073633294553,
+      "peak_rss_bytes": 4919214080,
+      "overhead_modules": [
+        "AstraSquares.Exact.Probe28Defs"
+      ],
+      "bundle_cpu_seconds": 19.854563,
+      "bundle_elapsed_seconds": 192.99014566582628,
+      "bundle_cpu_seconds_per_c_node": 0.005758283932714617,
+      "bundle_elapsed_seconds_per_c_node": 0.05597161997268744
+    },
+    "27": {
+      "modules": [
+        "AstraSquares.Exact.Probe27Batch0",
+        "AstraSquares.Exact.Probe27Batch1",
+        "AstraSquares.Exact.Probe27Batch2",
+        "AstraSquares.Exact.Probe27Batch3",
+        "AstraSquares.Exact.Probe27Batch4"
+      ],
+      "c_nodes": 16308,
+      "cpu_seconds": 70.040865,
+      "elapsed_seconds": 805.0473119157832,
+      "cpu_seconds_per_c_node": 0.004294877667402501,
+      "elapsed_seconds_per_c_node": 0.049365177331112536,
+      "longest_shard_elapsed": 192.34582079201937,
+      "peak_rss_bytes": 4596989952,
+      "overhead_modules": [
+        "AstraSquares.Exact.Probe27Defs",
+        "AstraSquares.Exact.Probe27Join"
+      ],
+      "bundle_cpu_seconds": 80.021282,
+      "bundle_elapsed_seconds": 933.969487706665,
+      "bundle_cpu_seconds_per_c_node": 0.0049068728231542805,
+      "bundle_elapsed_seconds_per_c_node": 0.05727063329081831
+    }
+  },
+  "projection": [
+    {
+      "n": 27,
+      "k": 10,
+      "sets": 7,
+      "c_nodes": 1511930,
+      "cpu_core_hours": 1.8290874274748645,
+      "elapsed_worker_hours": 17.41564068412206,
+      "calibration_side": 28,
+      "bundled_cpu_core_hours": 2.418367285108114,
+      "bundled_elapsed_worker_hours": 23.506992051473702
+    },
+    {
+      "n": 28,
+      "k": 10,
+      "sets": 167,
+      "c_nodes": 36471606,
+      "cpu_core_hours": 44.122251687853826,
+      "elapsed_worker_hours": 420.10965141829996,
+      "calibration_side": 28,
+      "bundled_cpu_core_hours": 58.33718411947167,
+      "bundled_elapsed_worker_hours": 567.0485752293298
+    },
+    {
+      "n": 23,
+      "k": 9,
+      "sets": 2,
+      "c_nodes": 100749,
+      "cpu_core_hours": 0.12019573058698184,
+      "elapsed_worker_hours": 1.3815256252589603,
+      "calibration_side": 27,
+      "bundled_cpu_core_hours": 0.1373229250166585,
+      "bundled_elapsed_worker_hours": 1.6027663981712927
+    },
+    {
+      "n": 24,
+      "k": 9,
+      "sets": 50,
+      "c_nodes": 2451426,
+      "cpu_core_hours": 2.9246041057471786,
+      "elapsed_worker_hours": 33.615299778916636,
+      "calibration_side": 27,
+      "bundled_cpu_core_hours": 3.341343227048279,
+      "bundled_elapsed_worker_hours": 38.998533190438216
+    },
+    {
+      "n": 25,
+      "k": 9,
+      "sets": 257,
+      "c_nodes": 13945009,
+      "cpu_core_hours": 16.63669659050747,
+      "elapsed_worker_hours": 191.22162282471118,
+      "calibration_side": 27,
+      "bundled_cpu_core_hours": 19.007329355761623,
+      "bundled_elapsed_worker_hours": 221.84430463226693
+    },
+    {
+      "n": 26,
+      "k": 9,
+      "sets": 956,
+      "c_nodes": 54608526,
+      "cpu_core_hours": 65.1491496575469,
+      "elapsed_worker_hours": 748.8221027168527,
+      "calibration_side": 27,
+      "bundled_cpu_core_hours": 74.4325255949761,
+      "bundled_elapsed_worker_hours": 868.7402408605881
+    },
+    {
+      "n": 27,
+      "k": 9,
+      "sets": 3023,
+      "c_nodes": 178425815,
+      "cpu_core_hours": 212.86584670321952,
+      "elapsed_worker_hours": 2446.672777200911,
+      "calibration_side": 27,
+      "bundled_cpu_core_hours": 243.1979951590704,
+      "bundled_elapsed_worker_hours": 2838.488727911219
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "long-shape-k7-31",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "31",
+    "31",
+    "--shape-set-first",
+    "--no-volume-prune",
+    "--exactly-k",
+    "7",
+    "--seconds",
+    "900"
+  ],
+  "rc": 0,
+  "seconds": 467.56864333408885,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        31,
+        31,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 0,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 1213021959,
+      "tilings": 0,
+      "volume_prunes": 0,
+      "shape_sets": 675896,
+      "seconds": 467.405874,
+      "nodes_per_second": 2595221.9,
+      "status": "done"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+⚠ [18448/18459] Replayed AstraMath.Incomparable.Defs
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean:33:4: The namespace `Incomparable` is duplicated in the declaration `AstraMath.Incomparable.Incomparable`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [18449/18459] Ran AstraMath.Incomparable.Defs:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18450/18459] Replayed AstraSquares.TenStatement
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18451/18459] Ran AstraSquares.TenStatement:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18452/18459] Replayed AstraSquares.TenFamily
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: AstraSquares/TenFamily.lean:97:0: 'AstraSquares.tenFamily_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18453/18459] Ran AstraSquares.TenFamily:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18454/18459] Replayed AstraSquares.TenWitnesses
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraSquares/TenWitnesses.lean:39:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AstraSquares/TenWitnesses.lean:39:65: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:39:69: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:98:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AstraSquares/TenWitnesses.lean:98:65: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:98:69: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:157:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AstraSquares/TenWitnesses.lean:157:65: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:157:69: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:216:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AstraSquares/TenWitnesses.lean:216:65: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:216:69: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:275:69: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: AstraSquares/TenWitnesses.lean:275:65: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: AstraSquares/TenWitnesses.lean:275:69: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18455/18459] Ran AstraSquares.TenWitnesses:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18456/18459] Replayed AstraSquares.Ten
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: AstraSquares/Ten.lean:25:0: 'AstraSquares.ten_tiles_from_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/Ten.lean:26:0: 'AstraSquares.tenTilesFrom29_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18457/18459] Ran AstraSquares.Ten:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18458/18459] Built AstraSquares.TenAudit (10s)
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: AstraSquares/TenAudit.lean:11:0: def AstraSquares.TenTilesFrom29 : Prop :=
+∀ (n : ℕ), 29 ≤ n → ∃ T, AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+info: AstraSquares/TenAudit.lean:15:0: def AstraSquares.TenTilesFrom29 : Prop :=
+∀ (n : ℕ),
+  29 ≤ n →
+    ∃ (T : Finset AstraMath.Incomparable.Box), AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+info: AstraSquares/TenAudit.lean:19:0: AstraSquares.ten_tiles_from_29 : ∀ (n : ℕ),
+  29 ≤ n →
+    ∃ (T : Finset AstraMath.Incomparable.Box), AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+info: AstraSquares/TenAudit.lean:24:0: 'AstraSquares.ten_fits_flat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:25:0: 'AstraSquares.tenFamily_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:26:0: 'AstraSquares.tenFamily_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:27:0: 'AstraSquares.tenFamily_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:28:0: 'AstraSquares.tenFamily_incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:29:0: 'AstraSquares.tenFamily_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:30:0: 'AstraSquares.tenFamily_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:31:0: 'AstraSquares.tenWitness29_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:32:0: 'AstraSquares.tenWitness29_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:33:0: 'AstraSquares.tenWitness30_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:34:0: 'AstraSquares.tenWitness30_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:35:0: 'AstraSquares.tenWitness31_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:36:0: 'AstraSquares.tenWitness31_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:37:0: 'AstraSquares.tenWitness32_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:38:0: 'AstraSquares.tenWitness32_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:39:0: 'AstraSquares.tenWitness33_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:40:0: 'AstraSquares.tenWitness33_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:41:0: 'AstraSquares.ten_tiles_from_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AstraSquares/TenAudit.lean:42:0: 'AstraSquares.tenTilesFrom29_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18459/18459] Ran AstraSquares.TenAudit:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18459 jobs).

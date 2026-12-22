@@ -1,0 +1,9 @@
+{
+  "rejected": [
+    "missing",
+    "duplicate",
+    "out-of-bounds",
+    "zero-width",
+    "overlap"
+  ]
+}

@@ -1,0 +1,2 @@
+W=27 H=27 kmax=40 nodes=6044090740 k8=16
+nice -n 10 ./sky2 27 27 40 9  1657.73s user 6.05s system 97% cpu 28:29.92 total

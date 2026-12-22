@@ -1,0 +1,3 @@
+[Phase A report](<~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/REPORT.md>) written.
+
+Counts, controls, negative probes, joins, and final audit passed. Candidate completeness and side-28 enumeration memory remain blockers. No full run started. Stopped.

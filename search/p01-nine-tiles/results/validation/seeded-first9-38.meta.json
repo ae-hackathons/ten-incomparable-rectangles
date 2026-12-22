@@ -1,0 +1,44 @@
+{
+  "name": "seeded-first9-38",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "38",
+    "38",
+    "--exactly-k",
+    "9",
+    "--first",
+    "--prefix-file",
+    "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p01-nine-tiles/results/validation/seeded-first9-38-seed.json",
+    "--seconds",
+    "60"
+  ],
+  "rc": 0,
+  "seconds": 14.566007249988616,
+  "counts": {
+    "9": 1
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        38,
+        38,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 12447750,
+      "tilings": 1,
+      "volume_prunes": 5180892,
+      "shape_sets": 0,
+      "seconds": 14.370518,
+      "nodes_per_second": 866200.51,
+      "status": "first"
+    }
+  ]
+}

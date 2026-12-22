@@ -1,0 +1,45 @@
+{
+  "name": "prefix3-incomp-fit",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "28",
+    "28",
+    "--seconds",
+    "30",
+    "--exactly-k",
+    "9",
+    "--prefix-file",
+    "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p01-nine-tiles/results/validation/prefix3.json",
+    "--no-prune",
+    "fit"
+  ],
+  "rc": 0,
+  "seconds": 0.08846387499943376,
+  "counts": {
+    "9": 1
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        28,
+        28,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 0,
+      "mutant": 0,
+      "nodes": 19619,
+      "tilings": 1,
+      "volume_prunes": 11427,
+      "shape_sets": 0,
+      "seconds": 0.010545,
+      "nodes_per_second": 1860502.61,
+      "status": "done"
+    }
+  ]
+}

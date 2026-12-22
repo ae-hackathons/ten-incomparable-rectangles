@@ -1,0 +1,27 @@
+{
+  "name": "stair-k8-26",
+  "cmd": [
+    "src/staircase",
+    "26",
+    "--exactly-k",
+    "8",
+    "--seconds",
+    "180"
+  ],
+  "rc": 0,
+  "seconds": 21.665605999995023,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "n": 26,
+      "k": 8,
+      "symmetry": 1,
+      "nodes": 112628019,
+      "shape_sets": 9211,
+      "tilings": 0,
+      "seconds": 21.548541,
+      "status": "done"
+    }
+  ]
+}

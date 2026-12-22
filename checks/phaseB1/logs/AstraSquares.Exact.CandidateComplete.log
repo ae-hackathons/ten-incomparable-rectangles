@@ -1,0 +1,2 @@
+'AstraSquares.Exact.candidateCompleteness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.rejectionBridge' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "taskpolicy",
+    "-b",
+    "nice",
+    "-n",
+    "15",
+    "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p02-ten-tiles/src/structsearch",
+    "33",
+    "10",
+    "11",
+    "1,2,3,4,5,6,7,8,9",
+    "--seconds",
+    "3600"
+  ],
+  "binary_sha256": "3d75dfba9ed54fe6cd3297382c09eb7da62fed224818923952875a178a1989c8",
+  "cap_seconds": 3660,
+  "started_utc": "2026-12-21T05:14:24.932734+00:00",
+  "elapsed_seconds": 226.65589879197069,
+  "status": -15,
+  "tilings_by_piece_count": {},
+  "summaries": []
+}

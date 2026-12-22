@@ -1,0 +1,82 @@
+[
+  {
+    "n": 29,
+    "job": "first10-29",
+    "ran": true,
+    "exit": 0,
+    "found_checked": 1,
+    "program_status": "first",
+    "nodes": 412135910,
+    "seconds": 145.311887
+  },
+  {
+    "n": 30,
+    "job": "first10-30",
+    "ran": true,
+    "exit": 0,
+    "found_checked": 1,
+    "program_status": "first",
+    "nodes": 941679330,
+    "seconds": 324.423422
+  },
+  {
+    "n": 31,
+    "job": "first10-31",
+    "ran": true,
+    "exit": 3,
+    "found_checked": 0,
+    "program_status": "incomplete",
+    "nodes": 1760198656,
+    "seconds": 600.000789
+  },
+  {
+    "n": 32,
+    "job": "first10-32",
+    "ran": true,
+    "exit": 3,
+    "found_checked": 0,
+    "program_status": "incomplete",
+    "nodes": 1762795520,
+    "seconds": 600.000145
+  },
+  {
+    "n": 33,
+    "job": "first10-33",
+    "ran": true,
+    "exit": 3,
+    "found_checked": 0,
+    "program_status": "incomplete",
+    "nodes": 1731072000,
+    "seconds": 600.001026
+  },
+  {
+    "n": 34,
+    "job": "first10-34",
+    "ran": true,
+    "exit": 3,
+    "found_checked": 0,
+    "program_status": "incomplete",
+    "nodes": 1709752320,
+    "seconds": 600.000611
+  },
+  {
+    "n": 35,
+    "job": "first10-35",
+    "ran": true,
+    "exit": 3,
+    "found_checked": 0,
+    "program_status": "incomplete",
+    "nodes": 1523650560,
+    "seconds": 600.002663
+  },
+  {
+    "n": 36,
+    "job": "first10-36",
+    "ran": true,
+    "exit": 3,
+    "found_checked": 0,
+    "program_status": "incomplete",
+    "nodes": 1527730176,
+    "seconds": 600.002871
+  }
+]

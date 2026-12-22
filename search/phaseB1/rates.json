@@ -1,0 +1,33 @@
+{
+ "27": {
+  "chunk_modules": 28,
+  "c_nodes": 1511732,
+  "cpu_s": 3524.4,
+  "elapsed_s": 3636.2,
+  "cpu_per_node": 0.002331339152706961,
+  "elapsed_per_node": 0.0024052940600582653,
+  "kernel_cpu_per_node": 0.0022553997666253014,
+  "max_rss_gb": 4.859
+ },
+ "28": {
+  "chunk_modules": 3,
+  "c_nodes": 159313,
+  "cpu_s": 371.6,
+  "elapsed_s": 382.1,
+  "cpu_per_node": 0.002332452467783546,
+  "elapsed_per_node": 0.0023985487687759317,
+  "kernel_cpu_per_node": 0.002255245962350844,
+  "max_rss_gb": 4.891
+ },
+ "import_baseline_cpu_s": 4.1,
+ "side28_projection": {
+  "rate_source": "side 28 calibration",
+  "total_chunk_nodes": 36466555,
+  "chunk_modules": 463,
+  "defs_and_joins": 334,
+  "cpu_hours": 24.11,
+  "longest_module_s": 229.6,
+  "wall_hours_2_workers_no_contention": 12.12,
+  "wall_hours_10_workers_no_contention": 2.48
+ }
+}

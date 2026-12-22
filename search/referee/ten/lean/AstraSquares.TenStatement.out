@@ -1,0 +1,5 @@
+exit 0
+sampled_peak_footprint_mb=562
+        4.80 real         1.12 user         2.91 sys
+          3459137536  maximum resident set size
+           589552216  peak memory footprint

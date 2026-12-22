@@ -1,0 +1,322 @@
+[
+  {
+    "module": "AstraSquares.Exact.Probe28Defs",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "probe_defs"
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "negative_probe",
+    "c_nodes": 3448,
+    "orientation_tests": 24940,
+    "first_placement": {
+      "si": 1,
+      "a": 2,
+      "b": 22,
+      "nodes": 3448
+    }
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Child0",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "negative_child",
+    "c_nodes": 1090
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Child1",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "negative_child",
+    "c_nodes": 2
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Child2",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "negative_child",
+    "c_nodes": 2
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Child3",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "negative_child",
+    "c_nodes": 1131
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Child4",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "negative_child",
+    "c_nodes": 1222
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Join",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "kind": "join",
+    "c_nodes": 1
+  },
+  {
+    "module": "AstraSquares.Exact.SmallJoin",
+    "kind": "small_join",
+    "c_nodes": 3,
+    "children": 2
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Defs",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "probe_defs"
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_probe",
+    "c_nodes": 16309,
+    "orientation_tests": 98776,
+    "first_placement": {
+      "si": 0,
+      "a": 1,
+      "b": 27,
+      "nodes": 16309
+    }
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child0",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 1
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child1",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 2941
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child2",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 282
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child3",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 2226
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child4",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 334
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child5",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 1674
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child6",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 486
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child7",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 1794
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child8",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 467
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child9",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 1516
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child10",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 371
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child11",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 1388
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child12",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 313
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child13",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 1065
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child14",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 658
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Child15",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "negative_child",
+    "c_nodes": 792
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Join",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "kind": "join",
+    "c_nodes": 1
+  },
+  {
+    "module": "AstraSquares.Exact.LiteralTable28",
+    "kind": "literal_elaboration",
+    "sets": 167
+  },
+  {
+    "module": "AstraSquares.Exact.Probe28Batch0",
+    "kind": "negative_batch",
+    "n": 28,
+    "k": 10,
+    "set_id": 46,
+    "c_nodes": 3447,
+    "children": [
+      "AstraSquares.Exact.Probe28Child0",
+      "AstraSquares.Exact.Probe28Child1",
+      "AstraSquares.Exact.Probe28Child2",
+      "AstraSquares.Exact.Probe28Child3",
+      "AstraSquares.Exact.Probe28Child4"
+    ]
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Batch0",
+    "kind": "negative_batch",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "c_nodes": 3224,
+    "children": [
+      "AstraSquares.Exact.Probe27Child0",
+      "AstraSquares.Exact.Probe27Child1",
+      "AstraSquares.Exact.Probe27Child2"
+    ]
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Batch1",
+    "kind": "negative_batch",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "c_nodes": 2560,
+    "children": [
+      "AstraSquares.Exact.Probe27Child3",
+      "AstraSquares.Exact.Probe27Child4"
+    ]
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Batch2",
+    "kind": "negative_batch",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "c_nodes": 3954,
+    "children": [
+      "AstraSquares.Exact.Probe27Child5",
+      "AstraSquares.Exact.Probe27Child6",
+      "AstraSquares.Exact.Probe27Child7"
+    ]
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Batch3",
+    "kind": "negative_batch",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "c_nodes": 3742,
+    "children": [
+      "AstraSquares.Exact.Probe27Child8",
+      "AstraSquares.Exact.Probe27Child9",
+      "AstraSquares.Exact.Probe27Child10",
+      "AstraSquares.Exact.Probe27Child11"
+    ]
+  },
+  {
+    "module": "AstraSquares.Exact.Probe27Batch4",
+    "kind": "negative_batch",
+    "n": 27,
+    "k": 9,
+    "set_id": 418,
+    "c_nodes": 2828,
+    "children": [
+      "AstraSquares.Exact.Probe27Child12",
+      "AstraSquares.Exact.Probe27Child13",
+      "AstraSquares.Exact.Probe27Child14",
+      "AstraSquares.Exact.Probe27Child15"
+    ]
+  }
+]

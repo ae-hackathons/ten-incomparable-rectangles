@@ -1,0 +1,50 @@
+AstraSquares/TenWitnesses.lean:39:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AstraSquares/TenWitnesses.lean:39:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:39:69: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:98:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AstraSquares/TenWitnesses.lean:98:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:98:69: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:157:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AstraSquares/TenWitnesses.lean:157:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:157:69: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:216:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AstraSquares/TenWitnesses.lean:216:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:216:69: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:275:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AstraSquares/TenWitnesses.lean:275:65: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AstraSquares/TenWitnesses.lean:275:69: warning: Unused tactic linter: `omega` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+exit 0
+sampled_peak_footprint_mb=1320
+       61.39 real        55.08 user         3.46 sys
+          4448419840  maximum resident set size
+          1510890816  peak memory footprint

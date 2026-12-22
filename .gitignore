@@ -1,0 +1,29 @@
+# Lean build output (Lake)
+.lake/
+lean/.lake/
+lean/build/
+
+# Compiled search programs
+search/**/incomp
+search/**/incomp-original
+search/**/staircase
+search/**/recheck
+search/**/gridsearch
+search/**/structsearch
+search/**/structsearch2
+*.o
+*.dSYM/
+a.out
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,212 @@
+[
+  {
+    "path": "lean-squares/AstraSquares/Exact/CandidateKernel27.lean",
+    "sha256": "39ec6d14376413b2d3db903be79399e01645b850ad24cc95da0da511be5d8428",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/CandidateMembership.lean",
+    "sha256": "67dc3d1f1c186a8108cbbb557c7eaca91ace7d7c29b5bffee13e070b4dc197bc",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Candidates.lean",
+    "sha256": "5ac7e1105826a5b1ad6cc3aa7e9e647af873e796a2b340d1339861bd2c0f7dc0",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/ControlEval.lean",
+    "sha256": "aca767a51c499abec0adafd93c5e4bbab4c14e8050d2167504655d2f4d11de84",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/ControlSets.lean",
+    "sha256": "7b53e900df21175a2681a3ea241ddedaf1488fa67b4ea4119d889c2d9578d2f4",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/ControlSource.lean",
+    "sha256": "c54b7697296cf5e6fc35cb457b68e7b634b89ae00ce9c80cf8e705f40fd7297a",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Counts.lean",
+    "sha256": "6d0b9442d72680e80abfb38227af2f1bfb48bc97156bbc4f4c7587013f86f823",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Encoding.lean",
+    "sha256": "28206fb74c633ede0bdd2fad505d9e2522d6b494f33e6ed541bc58303fde2fec",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/HighestCell.lean",
+    "sha256": "8cea8f4ac71fef8a1c59b21ac2ecb5793b785afc8974b26265724b0ffc5b5c93",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Impossible.lean",
+    "sha256": "68594ee2689d10f735784bc1c1724ab239c5d7672c6263a6ed183859722a0d85",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Interface.lean",
+    "sha256": "e52736686158be946d1fd79dbb66b079f8eacb35b59f0bafa1ebb55104caa3a0",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/LiteralTable27.lean",
+    "sha256": "5e0877288dcf9412088bbb5c6d0bbb3193c32186e77c5fda716fc6e48e6715ca",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/LiteralTable28.lean",
+    "sha256": "14f1d476bbb22bb5fb9fa32c31de205fd4fcc4f8e47bd09c27b4a5725053d0da",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/MutationKernel.lean",
+    "sha256": "e9eb96518661577b0a19897195e6f0749a863357de4b811bdf0d8bc78b89903e",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/MutationNonempty.lean",
+    "sha256": "31636befb7fab9efde94f0816457d852932efe27a3f0a362265dd24b2fdb2930",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/MutationRestrictive.lean",
+    "sha256": "f69f729186a86c88cf4f959a5440d2d5bb294574961012a65258727aecb6e704",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/PackingBridge.lean",
+    "sha256": "022687bdefb85d5132af341958e224bbae15b7de0bb88eb31b9b127b8bd58584",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/PhaseAAudit.lean",
+    "sha256": "20db22b3e925d5a5a7d9fe84ca4e4385e1924b8989ae153db0a5ffa774c103ff",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Positive27.lean",
+    "sha256": "19dbf3c285a5aa0ffc4184735aa944f89a99d4de205f6bf3e96ff8585819b7a8",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Positive29.lean",
+    "sha256": "095faf0adb74bc72aa3415ee37a352ce416bda85a529a82ff042b433b54004a7",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Batch0.lean",
+    "sha256": "556202c94c0056e4bb829084216d0bec9141b44cc9b5a89d1f5fcefabb301307",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Batch1.lean",
+    "sha256": "eef3da66610a203e00daee83ed1fecd0b002b609cdbd4086c2d4ae1980cc8a11",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Batch2.lean",
+    "sha256": "a107a89f4b20faf4289aabb97c179688c7134e693a201c264b69e121ccebb188",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Batch3.lean",
+    "sha256": "d34a68da5cf1cd9456d1dec5521817dfb00e6e175f4cf9bb3d59dab2d4679b5d",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Batch4.lean",
+    "sha256": "f310dcb221d6c7e0a906e481d816223a2fbc14dc32e733c7e1185883f3818d78",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Defs.lean",
+    "sha256": "e816a235b62964d152aa03b05e57e61aa9a310e3271df240b5e66dfee29588ef",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe27Join.lean",
+    "sha256": "c4c28144aa2b7ef57ba173af04d65e82086ec63058538066543c844edf189dcf",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe28.lean",
+    "sha256": "fef40e2c24e1fa3ef783a1d372566342ebbba5e77cc045878440156cb9e00aa5",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Probe28Defs.lean",
+    "sha256": "b55f6b89ffcf3f5d9f248e883cb80a6a818fe39f5358c01786e4b109654b03a5",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Search.lean",
+    "sha256": "067cff3ca5f0a15b25026e7636e40d05509993719a8b276c747fcbe73dd46424",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/SmallJoin.lean",
+    "sha256": "c516c8d1d5e96b8e10d3f00471870065dfa6861a5740b269fdfc432ea99c518a",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Split.lean",
+    "sha256": "1a1d68958fbe7cbe30ebc078b864ee9949a085f448f624be28035a325513edc7",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/Witness.lean",
+    "sha256": "e8073380bf86b67feec825ecfe0e50f2298cddc84e1f65080896d87d65b20875",
+    "compiled_successfully": true
+  },
+  {
+    "path": "lean-squares/AstraSquares/Exact/WitnessBridge.lean",
+    "sha256": "f1e135685832184d264549f8b6da6bd14868d4680426601d2feaac2eebdab511",
+    "compiled_successfully": true
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/generate_probes.py",
+    "sha256": "4b0dc6fd2bdfcc927a9d464b0de06688e59305a937271314e29ac447c54759bc"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/lean_child.py",
+    "sha256": "b781d0ee8bcfa15c0924518585a5a06b2bc2b9a3c309ed817fd47fd434dea370"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/reference_controls.py",
+    "sha256": "845426b06e43d2ce2e4eb50274e4a7ff89bbc6ba2ae598a0d6722dfe517b0cdc"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/run_c.py",
+    "sha256": "48ec41a4059dfd6a5e1d925a3da87c6860ffd63c2d24adab19b4858735bfc4d4"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/run_lean.py",
+    "sha256": "e6c6b33f16fab7533c3f20a34a31e77f7daba4b734896a96838978ea7485f72f"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/summarize_measurements.py",
+    "sha256": "ae7f737d34ed03c5c92e930c69eb12a8d9ddb43bf84f0fe36c769a3b48ae8f60"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/candidate_work.c",
+    "sha256": "4be2755eab9f557196bded6c7368a52eb468b9aff0fd6cc8c5b28bc7c7e5658a"
+  },
+  {
+    "path": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/setsearch.c",
+    "sha256": "17bcb54323ec15c24eb592693c31a890409ad1b32a5d1ac30ad2e452a5f3217d"
+  },
+  {
+    "path": "lean-squares/lakefile.toml",
+    "sha256": "bbee79c2fd79c5a8d5e673770f825ef20e12520609df9eed1fdfaf18a00a7085"
+  },
+  {
+    "path": "lean-squares/AstraSquares/TenWitnesses.lean",
+    "sha256": "9ff35fcb61ae6871a60602d9751462d52407588f524afd51dd8a138b818de97d"
+  }
+]

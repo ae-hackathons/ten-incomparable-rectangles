@@ -1,0 +1,16 @@
+'_private.AstraMath.Incomparable.Check.0.AstraMath.Incomparable.fits_iff_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AstraMath.Incomparable.fits_iff_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.fitsB_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.incomparableB_eq_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.insideB_eq_true' depends on axioms: [propext, Quot.sound]
+'AstraMath.Incomparable.containsB_eq_true' depends on axioms: [propext, Quot.sound]
+'AstraMath.Incomparable.separatedB_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.checkPairs_eq_true' depends on axioms: [propext, Quot.sound]
+'AstraMath.Incomparable.coverCells_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.AstraMath.Incomparable.Check.0.AstraMath.Incomparable.incomparable_irrefl' depends on axioms: [propext,
+ Quot.sound]
+'AstraMath.Incomparable.checkTilingIn_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.checkTiling_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraMath.Incomparable.checkTiling_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+⚠ [18448/18451] Replayed AstraMath.Incomparable.Defs
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean:33:4: The namespace `Incomparable` is duplicated in the declaration `AstraMath.Incomparable.Incomparable`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [18449/18451] Ran AstraMath.Incomparable.Defs:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18450/18451] Built AstraSquares.TenStatement (11s)
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18451/18451] Ran AstraSquares.TenStatement:irArts
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AstraMath/Incomparable/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18451 jobs).

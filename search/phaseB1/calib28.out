@@ -1,0 +1,13 @@
+{"module": "AstraSquares.Exact.Pack28.S14Defs", "exit_code": 0, "elapsed_wall": 5.039230624912307, "stop_reason": null, "cpu": 4.15, "rss_gb": 3.468}
+
+{"module": "AstraSquares.Exact.Pack28.S14M02", "exit_code": 0, "elapsed_wall": 8.078115375014022, "stop_reason": null, "cpu": 7.29, "rss_gb": 4.062}
+
+{"module": "AstraSquares.Exact.Pack28.S51Defs", "exit_code": 0, "elapsed_wall": 5.045171584002674, "stop_reason": null, "cpu": 4.15, "rss_gb": 3.468}
+
+{"module": "AstraSquares.Exact.Pack28.S51M01", "exit_code": 0, "elapsed_wall": 144.1729835420847, "stop_reason": null, "cpu": 140.37, "rss_gb": 4.891}
+
+{"module": "AstraSquares.Exact.Pack28.S51M00", "exit_code": 0, "elapsed_wall": 229.86746941599995, "stop_reason": null, "cpu": 223.93, "rss_gb": 4.752}
+
+{"module": "AstraSquares.Exact.Pack28.S51Join", "exit_code": 0, "elapsed_wall": 9.073764791944996, "stop_reason": null, "cpu": 8.67, "rss_gb": 3.551}
+'AstraSquares.Exact.p28s51_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+

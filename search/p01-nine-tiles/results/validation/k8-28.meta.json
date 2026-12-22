@@ -1,0 +1,40 @@
+{
+  "name": "k8-28",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "28",
+    "28",
+    "--seconds",
+    "180",
+    "--exactly-k",
+    "8",
+    "--first"
+  ],
+  "rc": 3,
+  "seconds": 180.2450893339701,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        28,
+        28,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 425381888,
+      "tilings": 0,
+      "volume_prunes": 292756177,
+      "shape_sets": 0,
+      "seconds": 180.003001,
+      "nodes_per_second": 2363193.31,
+      "status": "incomplete"
+    }
+  ]
+}

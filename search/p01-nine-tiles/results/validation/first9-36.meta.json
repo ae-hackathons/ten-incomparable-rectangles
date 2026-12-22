@@ -1,0 +1,40 @@
+{
+  "name": "first9-36",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "36",
+    "36",
+    "--seconds",
+    "90",
+    "--exactly-k",
+    "9",
+    "--first"
+  ],
+  "rc": 3,
+  "seconds": 90.27397545799613,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        36,
+        36,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 117624832,
+      "tilings": 0,
+      "volume_prunes": 101452525,
+      "shape_sets": 0,
+      "seconds": 90.062993,
+      "nodes_per_second": 1306028.46,
+      "status": "incomplete"
+    }
+  ]
+}

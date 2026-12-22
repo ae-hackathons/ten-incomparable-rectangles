@@ -1,0 +1,315 @@
+[
+  {
+    "n": 1,
+    "job": "p2-n1-complete",
+    "complete": true,
+    "nodes": 1,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 2,
+    "job": "p2-n2-complete",
+    "complete": true,
+    "nodes": 1,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 3,
+    "job": "p2-n3-complete",
+    "complete": true,
+    "nodes": 9,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 4,
+    "job": "p2-n4-complete",
+    "complete": true,
+    "nodes": 16,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 5,
+    "job": "p2-n5-complete",
+    "complete": true,
+    "nodes": 43,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 6,
+    "job": "p2-n6-complete",
+    "complete": true,
+    "nodes": 90,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 7,
+    "job": "p2-n7-complete",
+    "complete": true,
+    "nodes": 170,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 8,
+    "job": "p2-n8-complete",
+    "complete": true,
+    "nodes": 385,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 9,
+    "job": "p2-n9-complete",
+    "complete": true,
+    "nodes": 754,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 10,
+    "job": "p2-n10-complete",
+    "complete": true,
+    "nodes": 1502,
+    "seconds": 0.0,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 11,
+    "job": "p2-n11-complete",
+    "complete": true,
+    "nodes": 2809,
+    "seconds": 0.001,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 12,
+    "job": "p2-n12-complete",
+    "complete": true,
+    "nodes": 5362,
+    "seconds": 0.003,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 13,
+    "job": "p2-n13-complete",
+    "complete": true,
+    "nodes": 10242,
+    "seconds": 0.005,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 14,
+    "job": "p2-n14-complete",
+    "complete": true,
+    "nodes": 18885,
+    "seconds": 0.01,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 15,
+    "job": "p2-n15-complete",
+    "complete": true,
+    "nodes": 35034,
+    "seconds": 0.023,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 16,
+    "job": "p2-n16-complete",
+    "complete": true,
+    "nodes": 65830,
+    "seconds": 0.039,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 17,
+    "job": "p2-n17-complete",
+    "complete": true,
+    "nodes": 123462,
+    "seconds": 0.098,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 18,
+    "job": "p2-n18-complete",
+    "complete": true,
+    "nodes": 227831,
+    "seconds": 0.154,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 19,
+    "job": "p2-n19-complete",
+    "complete": true,
+    "nodes": 418303,
+    "seconds": 0.369,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 20,
+    "job": "p2-n20-complete",
+    "complete": true,
+    "nodes": 765764,
+    "seconds": 0.708,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 21,
+    "job": "p2-n21-complete",
+    "complete": true,
+    "nodes": 1423451,
+    "seconds": 1.632,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 22,
+    "job": "p2-n22-complete",
+    "complete": true,
+    "nodes": 2552827,
+    "seconds": 2.367,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 23,
+    "job": "p2-n23-complete",
+    "complete": true,
+    "nodes": 4641675,
+    "seconds": 4.311,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 24,
+    "job": "p2-n24-complete",
+    "complete": true,
+    "nodes": 8312361,
+    "seconds": 8.358,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 25,
+    "job": "p2-n25-complete",
+    "complete": true,
+    "nodes": 14955152,
+    "seconds": 15.951,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 26,
+    "job": "p2-n26-complete",
+    "complete": true,
+    "nodes": 26315790,
+    "seconds": 34.057,
+    "tilings": 0,
+    "by_piece_count": {},
+    "ten_tile": 0
+  },
+  {
+    "n": 27,
+    "job": "p2-n27-complete",
+    "complete": true,
+    "nodes": 46849954,
+    "seconds": 52.894,
+    "tilings": 16,
+    "by_piece_count": {
+      "8": 16
+    },
+    "ten_tile": 0
+  },
+  {
+    "n": 28,
+    "job": "p2-n28-complete",
+    "complete": true,
+    "nodes": 81769862,
+    "seconds": 97.436,
+    "tilings": 64,
+    "by_piece_count": {
+      "8": 16,
+      "9": 48
+    },
+    "ten_tile": 0
+  },
+  {
+    "n": 29,
+    "job": "p2-n29-complete",
+    "complete": true,
+    "nodes": 143805018,
+    "seconds": 178.533,
+    "tilings": 88,
+    "by_piece_count": {
+      "8": 16,
+      "9": 64,
+      "10": 8
+    },
+    "ten_tile": 8
+  },
+  {
+    "n": 30,
+    "job": "p2-n30-complete",
+    "complete": true,
+    "nodes": 248404359,
+    "seconds": 317.18,
+    "tilings": 152,
+    "by_piece_count": {
+      "8": 48,
+      "9": 48,
+      "10": 56
+    },
+    "ten_tile": 56
+  }
+]

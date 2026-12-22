@@ -1,0 +1,41 @@
+import AstraSquares.Exact.RangeSplit
+namespace AstraSquares.Exact
+open AstraMath.Incomparable
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+def p28s39R : List Shape := [(1,1,28),(1,2,23),(1,3,21),(1,4,20),(1,5,17),(1,6,16),(1,7,13),(1,8,12),(1,9,11),(1,10,10)]
+def p28s39 : AnchorState := ⟨2^(28*28)-1, anchorPieces ![28,28,1] p28s39R⟩
+def p28s39_0 : AnchorState := p28s39.child ![28,28,1] 0
+def p28s39_1 : AnchorState := p28s39.child ![28,28,1] 1
+def p28s39_3 : AnchorState := p28s39.child ![28,28,1] 3
+def p28s39_4 : AnchorState := p28s39.child ![28,28,1] 4
+def p28s39_5 : AnchorState := p28s39.child ![28,28,1] 5
+def p28s39_6 : AnchorState := p28s39.child ![28,28,1] 6
+def p28s39_7 : AnchorState := p28s39.child ![28,28,1] 7
+def p28s39_8 : AnchorState := p28s39.child ![28,28,1] 8
+def p28s39_9 : AnchorState := p28s39.child ![28,28,1] 9
+def p28s39_10 : AnchorState := p28s39.child ![28,28,1] 10
+def p28s39_11 : AnchorState := p28s39.child ![28,28,1] 11
+def p28s39_12 : AnchorState := p28s39.child ![28,28,1] 12
+def p28s39_13 : AnchorState := p28s39.child ![28,28,1] 13
+def p28s39_14 : AnchorState := p28s39.child ![28,28,1] 14
+def p28s39_15 : AnchorState := p28s39.child ![28,28,1] 15
+def p28s39_16 : AnchorState := p28s39.child ![28,28,1] 16
+def p28s39_17 : AnchorState := p28s39.child ![28,28,1] 17
+def p28s39_18 : AnchorState := p28s39.child ![28,28,1] 18
+def p28s39_0_1 : AnchorState := p28s39_0.child ![28,28,1] 1
+def p28s39_0_3 : AnchorState := p28s39_0.child ![28,28,1] 3
+def p28s39_0_5 : AnchorState := p28s39_0.child ![28,28,1] 5
+def p28s39_0_7 : AnchorState := p28s39_0.child ![28,28,1] 7
+def p28s39_0_9 : AnchorState := p28s39_0.child ![28,28,1] 9
+def p28s39_1_1 : AnchorState := p28s39_1.child ![28,28,1] 1
+def p28s39_1_3 : AnchorState := p28s39_1.child ![28,28,1] 3
+def p28s39_1_5 : AnchorState := p28s39_1.child ![28,28,1] 5
+def p28s39_3_0 : AnchorState := p28s39_3.child ![28,28,1] 0
+def p28s39_3_2 : AnchorState := p28s39_3.child ![28,28,1] 2
+def p28s39_3_4 : AnchorState := p28s39_3.child ![28,28,1] 4
+def p28s39_5_0 : AnchorState := p28s39_5.child ![28,28,1] 0
+def p28s39_5_2 : AnchorState := p28s39_5.child ![28,28,1] 2
+def p28s39_7_0 : AnchorState := p28s39_7.child ![28,28,1] 0
+def p28s39_7_2 : AnchorState := p28s39_7.child ![28,28,1] 2
+end AstraSquares.Exact

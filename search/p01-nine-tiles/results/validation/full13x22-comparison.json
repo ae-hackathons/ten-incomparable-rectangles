@@ -1,0 +1,58 @@
+[
+  {
+    "exe": "src/incomp-original",
+    "mode": "default",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp-original",
+    "mode": "all",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp-original",
+    "mode": "fit",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp-original",
+    "mode": "volume",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp",
+    "mode": "default",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp",
+    "mode": "all",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp",
+    "mode": "fit",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  },
+  {
+    "exe": "src/incomp",
+    "mode": "volume",
+    "rc": 0,
+    "count": 4,
+    "equal": true
+  }
+]

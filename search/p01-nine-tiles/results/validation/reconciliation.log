@@ -1,0 +1,33 @@
+[
+  {
+    "name": "count cap off at 27 vs archived unmodified search",
+    "status": "INCOMPLETE",
+    "left": 4,
+    "right": 8
+  },
+  {
+    "name": "count cap off at 28 vs archived unmodified probe",
+    "status": "INCOMPLETE",
+    "left": 16,
+    "right": 32
+  },
+  {
+    "name": "exactly nine at 28 vs filtered probe",
+    "status": "INCOMPLETE",
+    "left": 0,
+    "right": 24
+  },
+  {
+    "name": "independent 27 vs orbit-expanded unmodified",
+    "status": "PASS",
+    "left": 16,
+    "right": 16
+  },
+  {
+    "name": "independent nine at 28 vs orbit-expanded probe",
+    "status": "PASS",
+    "left": 48,
+    "right": 48
+  }
+]
+comparisons 6 {'PASS': 3, 'FAIL': 0, 'INCOMPLETE': 3}

@@ -1,0 +1,4 @@
+'AstraSquares.Exact.corner_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.boxMask_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.anchorSearch_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.productionFuel_exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]

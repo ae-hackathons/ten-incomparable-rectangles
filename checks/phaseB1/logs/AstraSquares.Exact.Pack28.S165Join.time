@@ -1,0 +1,18 @@
+       14.04 real         7.62 user         3.11 sys
+          3561226240  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              219843  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   9  voluntary context switches
+               29781  involuntary context switches
+           204443364  instructions retired
+           107786413  cycles elapsed
+            10338928  peak memory footprint

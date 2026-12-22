@@ -1,0 +1,2 @@
+AstraSquares/Exact/CandidateExpand28.lean:10:2: error: `simp` failed: maximum number of steps exceeded
+'AstraSquares.Exact.candidates28_expand' depends on axioms: [propext, sorryAx]

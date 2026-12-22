@@ -1,0 +1,16 @@
+[
+  {
+    "n": 27,
+    "reference": "results/provenance/count-27x27-final.jsonl",
+    "modified": "results/validation/retry-modified27.jsonl",
+    "byte_identical": true,
+    "sha256": "9d3e0c69243b45ac0720e5e4d713c3e4a5953a0ca6e1131269fffdbec1ac44f3"
+  },
+  {
+    "n": 28,
+    "reference": "results/probe/t28.jsonl",
+    "modified": "results/validation/retry-modified28.jsonl",
+    "byte_identical": true,
+    "sha256": "635581dbc3129d08502f215f1e4d3beb30fb85de36c047e3a4e02f0ff1b94d9c"
+  }
+]

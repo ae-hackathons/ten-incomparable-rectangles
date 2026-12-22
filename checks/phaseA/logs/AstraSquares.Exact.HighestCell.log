@@ -1,0 +1,3 @@
+'AstraSquares.Exact.highest_index' depends on axioms: [propext]
+'AstraSquares.Exact.highest_mask' depends on axioms: [propext, Classical.choice]
+'AstraSquares.Exact.highest_witness' depends on axioms: [propext, Classical.choice]

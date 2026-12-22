@@ -1,0 +1,16 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "-j",
+    "1",
+    "-M",
+    "11000",
+    "-o",
+    ".lake/build/lib/lean/AstraSquares/Family.olean",
+    "AstraSquares/Family.lean"
+  ],
+  "seconds": 107.42974070785567,
+  "status": 0
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "src/incomp",
+    "--self-test"
+  ],
+  "comparison_tests": 1450,
+  "ok": true,
+  "provenance": "recorded from initial successful tool output"
+}

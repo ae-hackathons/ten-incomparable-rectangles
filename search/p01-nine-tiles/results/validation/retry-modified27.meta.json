@@ -1,0 +1,39 @@
+{
+  "name": "retry-modified27",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "27",
+    "27",
+    "--seconds",
+    "1900"
+  ],
+  "rc": 0,
+  "seconds": 1435.2290385421365,
+  "counts": {
+    "8": 8
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        27,
+        27,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 2546675176,
+      "tilings": 8,
+      "volume_prunes": 1745655018,
+      "shape_sets": 0,
+      "seconds": 1435.039416,
+      "nodes_per_second": 1774637.79,
+      "status": "done"
+    }
+  ]
+}

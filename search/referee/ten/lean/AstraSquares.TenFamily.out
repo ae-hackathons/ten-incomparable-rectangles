@@ -1,0 +1,6 @@
+'AstraSquares.tenFamily_is_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+sampled_peak_footprint_mb=680
+       18.35 real        14.12 user         3.05 sys
+          3711156224  maximum resident set size
+           785029960  peak memory footprint

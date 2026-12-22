@@ -1,0 +1,156 @@
+# p02 validation log, started 2026-12-20 14:58:52
+# recheck = src/recheck.c built with: clang -O3 -march=native -o src/recheck src/recheck.c
+
+## V1. 3x5x9 box: a tiling exists; count ALL tilings, no symmetry reduction (p01: 8)
+$ nice -n 5 src/recheck 3 5 9 --print   [rc=0, 0.02s]
+   -> nodes=6702 tilings=8 seconds=0.003 complete=True
+$ python3 src/verify.py results/tilings_3x5x9.jsonl   [rc=0, 0.02s]
+   verify.py: results/tilings_3x5x9.jsonl tiling#0: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#1: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#2: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#3: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#4: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#5: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#6: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl tiling#7: OK dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+   verify.py: results/tilings_3x5x9.jsonl: 8 tiling(s), 8 distinct, all valid: True
+$ nice -n 5 src/recheck 3 9 5   [rc=0, 0.01s]
+   -> other axis order [3, 9, 5]: nodes=6546 tilings=8 seconds=0.002 complete=True
+$ nice -n 5 src/recheck 5 3 9   [rc=0, 0.04s]
+   -> other axis order [5, 3, 9]: nodes=6706 tilings=8 seconds=0.002 complete=True
+$ nice -n 5 src/recheck 5 9 3   [rc=0, 0.03s]
+   -> other axis order [5, 9, 3]: nodes=6659 tilings=8 seconds=0.002 complete=True
+$ nice -n 5 src/recheck 9 3 5   [rc=0, 0.01s]
+   -> other axis order [9, 3, 5]: nodes=6522 tilings=8 seconds=0.001 complete=True
+$ nice -n 5 src/recheck 9 5 3   [rc=0, 0.01s]
+   -> other axis order [9, 5, 3]: nodes=6496 tilings=8 seconds=0.001 complete=True
+$ nice -n 5 src/recheck 3 5 9 --audit   [rc=0, 0.02s]
+   -> with --audit (brute-force check of every branching cell and every scanned corner): nodes=6702 tilings=8 seconds=0.021 complete=True
+$ nice -n 5 src/recheck 3 5 9 --no-volume-prune   [rc=0, 0.01s]
+   -> with pruning P2 switched off: nodes=10054 tilings=8 seconds=0.004 complete=True
+$ python3 src/bruteforce.py 3 5 9 incomparable   [rc=0, 2.05s]
+   -> independent slow enumerator (least-cell, Python): {"dims": [3, 5, 9], "mode": "incomparable", "tilings": 8, "seconds": 2.04}
+
+## V2. 13x22 rectangle (2D, Z=1): a 7-piece tiling exists (Yao-Reingold-Sands)
+$ nice -n 5 src/recheck 22 13 1 --print   [rc=0, 0.20s]
+   -> nodes=136084 tilings=4 seconds=0.029 complete=True; pieces per tiling: [7]
+$ python3 src/verify.py results/tilings_13x22.jsonl   [rc=0, 0.16s]
+   verify.py: results/tilings_13x22.jsonl tiling#0: OK dims=[22, 13, 1] pieces=7 shapes=[(1, 1, 18), (1, 2, 16), (1, 3, 13), (1, 4, 11), (1, 5, 10), (1, 6, 9), (1, 7, 7)]
+   verify.py: results/tilings_13x22.jsonl tiling#1: OK dims=[22, 13, 1] pieces=7 shapes=[(1, 1, 18), (1, 2, 16), (1, 3, 13), (1, 4, 11), (1, 5, 10), (1, 6, 9), (1, 7, 7)]
+   verify.py: results/tilings_13x22.jsonl tiling#2: OK dims=[22, 13, 1] pieces=7 shapes=[(1, 1, 18), (1, 2, 16), (1, 3, 13), (1, 4, 11), (1, 5, 10), (1, 6, 9), (1, 7, 7)]
+   verify.py: results/tilings_13x22.jsonl tiling#3: OK dims=[22, 13, 1] pieces=7 shapes=[(1, 1, 18), (1, 2, 16), (1, 3, 13), (1, 4, 11), (1, 5, 10), (1, 6, 9), (1, 7, 7)]
+   verify.py: results/tilings_13x22.jsonl: 4 tiling(s), 4 distinct, all valid: True
+$ nice -n 5 src/recheck 13 22 1   [rc=0, 0.22s]
+   -> other axis order [13,22,1]: nodes=144864 tilings=4 seconds=0.038 complete=True
+$ nice -n 5 src/recheck 22 13 1 --audit   [rc=0, 0.73s]
+   -> with --audit: nodes=136084 tilings=4 seconds=0.556 complete=True
+   -> independent Python enumerator, run separately (results/bruteforce_13x22.log): {"dims": [22, 13, 1], "mode": "incomparable", "tilings": 4, "seconds": 66.42}
+
+## V3. Squares n x n (2D, Z=1), n = 1..30: expect no tiling up to 26 (Georgiou 2026: none up to 26)
+   (runs use --first: a run that finds a tiling stops there and is saved, then checked by verify.py)
+   (30 is this program's limit: the x-extent is a 32-bit row mask)
+$ nice -n 5 src/recheck 1 1 1 --first --print   [rc=0, 0.18s]
+   n= 1: nodes=1 tilings=0 seconds=0.0 complete=True
+   n= 2: nodes=1 tilings=0 seconds=0.0 complete=True
+   n= 3: nodes=9 tilings=0 seconds=0.0 complete=True
+   n= 4: nodes=16 tilings=0 seconds=0.0 complete=True
+   n= 5: nodes=43 tilings=0 seconds=0.0 complete=True
+   n= 6: nodes=90 tilings=0 seconds=0.0 complete=True
+   n= 7: nodes=170 tilings=0 seconds=0.0 complete=True
+   n= 8: nodes=385 tilings=0 seconds=0.0 complete=True
+   n= 9: nodes=754 tilings=0 seconds=0.0 complete=True
+   n=10: nodes=1502 tilings=0 seconds=0.0 complete=True
+   n=11: nodes=2809 tilings=0 seconds=0.0 complete=True
+   n=12: nodes=5362 tilings=0 seconds=0.001 complete=True
+   n=13: nodes=10242 tilings=0 seconds=0.002 complete=True
+   n=14: nodes=18885 tilings=0 seconds=0.003 complete=True
+   n=15: nodes=35034 tilings=0 seconds=0.006 complete=True
+   n=16: nodes=65830 tilings=0 seconds=0.012 complete=True
+   n=17: nodes=123462 tilings=0 seconds=0.023 complete=True
+   n=18: nodes=227831 tilings=0 seconds=0.046 complete=True
+   n=19: nodes=418303 tilings=0 seconds=0.096 complete=True
+$ nice -n 5 src/recheck 20 20 1 --first --print   [rc=0, 0.20s]
+   n=20: nodes=765764 tilings=0 seconds=0.187 complete=True
+   n=21: nodes=1423451 tilings=0 seconds=0.365 complete=True
+   n=22: nodes=2552827 tilings=0 seconds=0.771 complete=True
+   n=23: nodes=4641675 tilings=0 seconds=1.39 complete=True
+   n=24: nodes=8312361 tilings=0 seconds=2.294 complete=True
+   n=25: nodes=14955152 tilings=0 seconds=4.428 complete=True
+$ nice -n 5 src/recheck 26 26 1 --first --print   [rc=0, 8.02s]
+   n=26: nodes=26315790 tilings=0 seconds=7.834 complete=True
+   n=27: nodes=1926157 tilings=1 seconds=0.48 complete=False
+   -> tiling of the 27x27 square found (8 pieces), saved tiling_square_27.json; verify.py: OK dims=[27, 27, 1] pieces=8 shapes=[(1, 1, 27), (1, 3, 23), (1, 4, 21), (1, 5, 19), (1, 6, 18), (1, 7, 17), (1, 8, 16), (1, 9, 11)]; consistent with Georgiou (<= 26 only)
+   n=28: nodes=2918165 tilings=1 seconds=0.749 complete=False
+   -> tiling of the 28x28 square found (9 pieces), saved tiling_square_28.json; verify.py: OK dims=[28, 28, 1] pieces=9 shapes=[(1, 1, 28), (1, 2, 25), (1, 3, 23), (1, 4, 22), (1, 5, 19), (1, 6, 18), (1, 7, 17), (1, 8, 16), (1, 9, 11)]; consistent with Georgiou (<= 26 only)
+   n=29: nodes=2646967 tilings=1 seconds=0.695 complete=False
+   -> tiling of the 29x29 square found (10 pieces), saved tiling_square_29.json; verify.py: OK dims=[29, 29, 1] pieces=10 shapes=[(1, 1, 25), (1, 2, 20), (1, 3, 19), (1, 4, 18), (1, 5, 17), (1, 6, 16), (1, 7, 15), (1, 8, 14), (1, 9, 13), (1, 11, 12)]; consistent with Georgiou (<= 26 only)
+$ nice -n 5 src/recheck 30 30 1 --first --print   [rc=0, 1.57s]
+   n=30: nodes=4743086 tilings=1 seconds=1.377 complete=False
+   -> tiling of the 30x30 square found (10 pieces), saved tiling_square_30.json; verify.py: OK dims=[30, 30, 1] pieces=10 shapes=[(1, 1, 26), (1, 2, 21), (1, 3, 20), (1, 4, 19), (1, 5, 18), (1, 6, 17), (1, 7, 16), (1, 8, 15), (1, 10, 14), (1, 11, 12)]; consistent with Georgiou (<= 26 only)
+   squares total search seconds: 20.8
+
+## V4. Every box a<=b<=c with abc < 135: expect no tiling (3x5x9 = 135 is Jepsen's least volume)
+   (run as X=a, Y=b, Z=c; one command per box, e.g. the first and last are shown)
+$ nice -n 5 src/recheck 1 1 1 --print   [rc=0, 0.18s]
+$ nice -n 5 src/recheck 5 5 5 --print   [rc=0, 0.01s]
+   -> boxes checked: 463; complete: 463; boxes with a tiling: 0; total nodes 501079; wall 66.7s
+   -> same 463 boxes with the independent Python enumerator (src/bruteforce.py X Y Z incomparable): boxes with a tiling: 0; wall 71.8s
+   context: boxes with volume 135..200 that have a tiling: ['3x5x9 (8 tilings)', '3x6x9 (8 tilings)', '3x4x15 (8 tilings)', '3x6x10 (16 tilings)', '3x4x16 (8 tilings)', '3x5x13 (8 tilings)', '3x6x11 (16 tilings)']
+
+## V5. Mutation test: --mutate allows comparable/equal shapes (everything else kept)
+$ nice -n 5 src/recheck 2 2 2   [rc=0, 0.00s]
+   -> normal mode, 2x2x2: nodes=1 tilings=0 seconds=0.0 complete=True
+$ nice -n 5 src/recheck 2 2 2 --mutate --first --print   [rc=0, 0.01s]
+   -> --mutate --first, 2x2x2: nodes=9 tilings=1 seconds=0.0 complete=False; first tiling found: [[0, 0, 0, 1, 1, 1], [1, 0, 0, 1, 1, 1], [0, 1, 0, 1, 1, 1], [1, 1, 0, 1, 1, 1], [0, 0, 1, 1, 1, 1], [1, 0, 1, 1, 1, 1], [0, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]]
+$ python3 src/verify.py results/mutation_2x2x2_first.json   [rc=1, 0.02s]
+   verify.py (expected: a valid partition but FAIL on comparability): results/mutation_2x2x2_first.json tiling#0: FAIL dims=[2, 2, 2] pieces=8 shapes=[(1, 1, 1), (1, 1, 1), (1, 1, 1), (1, 1, 1), (1, 1, 1), (1, 1, 1), (1, 1, 1), (1, 1, 1)]
+   verify.py:     - boxes 0 (1, 1, 1) and 1 (1, 1, 1) are comparable
+   verify.py:     - boxes 0 (1, 1, 1) and 2 (1, 1, 1) are comparable
+   verify.py:     - boxes 0 (1, 1, 1) and 3 (1, 1, 1) are comparable
+   verify.py:     - boxes 0 (1, 1, 1) and 4 (1, 1, 1) are comparable
+   verify.py:     - boxes 0 (1, 1, 1) and 5 (1, 1, 1) are comparable
+   verify.py:     - boxes 0 (1, 1, 1) and 6 (1, 1, 1) are comparable
+   verify.py:     - ... 22 more error(s)
+   verify.py: results/mutation_2x2x2_first.json: 1 tiling(s), 1 distinct, all valid: False
+   counts of ALL partitions into >= 2 boxes, recheck --mutate vs independent Python enumerator:
+$ nice -n 5 src/recheck 2 2 2 --mutate --audit   [rc=0, 0.00s]
+$ python3 src/bruteforce.py 2 2 2 any   [rc=0, 0.01s]
+   [2, 2, 2]: recheck 153  python 153  MATCH
+$ nice -n 5 src/recheck 2 2 3 --mutate --audit   [rc=0, 0.01s]
+$ python3 src/bruteforce.py 2 2 3 any   [rc=0, 0.01s]
+   [2, 2, 3]: recheck 3407  python 3407  MATCH
+$ nice -n 5 src/recheck 3 3 1 --mutate --audit   [rc=0, 0.01s]
+$ python3 src/bruteforce.py 3 3 1 any   [rc=0, 0.01s]
+   [3, 3, 1]: recheck 321  python 321  MATCH
+$ nice -n 5 src/recheck 4 4 1 --mutate --audit   [rc=0, 0.04s]
+$ python3 src/bruteforce.py 4 4 1 any   [rc=0, 0.03s]
+   [4, 4, 1]: recheck 70877  python 70877  MATCH
+$ nice -n 5 src/recheck 2 3 3 --mutate   [rc=0, 0.05s]
+$ python3 src/bruteforce.py 2 3 3 any   [rc=0, 0.14s]
+   [2, 3, 3]: recheck 415633  python 415633  MATCH
+$ nice -n 5 src/recheck 2 3 4 --mutate   [rc=0, 5.65s]
+$ python3 src/bruteforce.py 2 3 4 any   [rc=0, 15.89s]
+   [2, 3, 4]: recheck 53851311  python 53851311  MATCH
+$ nice -n 5 src/recheck 5 5 1 --mutate   [rc=0, 7.14s]
+$ python3 src/bruteforce.py 5 5 1 any   [rc=0, 25.45s]
+   [5, 5, 1]: recheck 84231995  python 84231995  MATCH
+   (OEIS A116694, partitions of an n x n square into rectangles incl. the trivial one: 1, 8, 322, 70878, 84231996; minus the 1-piece partition: 321, 70877, 84231995)
+
+## V6. verify.py rejects broken tilings (built from the first 3x5x9 tiling)
+$ python3 src/verify.py results/verify_negative_tests.jsonl   [rc=1, 0.15s]
+   results/verify_negative_tests.jsonl tiling#0: FAIL dims=[3, 5, 9] pieces=5 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 4, 4), (3, 3, 4)]
+       - 20 cell(s) not covered exactly once, e.g. (x,y,z,count)=[(0, 0, 0, 0), (0, 0, 1, 0), (0, 1, 0, 0)]
+   results/verify_negative_tests.jsonl tiling#1: FAIL dims=[3, 5, 9] pieces=7 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 2, 5), (2, 2, 5), (2, 4, 4), (3, 3, 4)]
+       - 20 cell(s) not covered exactly once, e.g. (x,y,z,count)=[(0, 0, 0, 2), (0, 0, 1, 2), (0, 1, 0, 2)]
+       - boxes 0 (2, 5, 2) and 6 (2, 5, 2) are comparable
+   results/verify_negative_tests.jsonl tiling#2: FAIL dims=[3, 5, 9] pieces=6 shapes=[(1, 1, 9), (1, 2, 7), (1, 4, 6), (2, 3, 5), (2, 4, 4), (3, 3, 4)]
+       - 10 cell(s) not covered exactly once, e.g. (x,y,z,count)=[(0, 0, 2, 2), (0, 1, 2, 2), (0, 2, 2, 2)]
+   results/verify_negative_tests.jsonl tiling#3: FAIL dims=[2, 2, 2] pieces=2 shapes=[(1, 2, 2), (1, 2, 2)]
+       - boxes 0 (1, 2, 2) and 1 (1, 2, 2) are comparable
+   results/verify_negative_tests.jsonl tiling#4: FAIL dims=[2, 3, 1] pieces=2 shapes=[(1, 1, 2), (1, 2, 2)]
+       - boxes 0 (2, 1, 1) and 1 (2, 2, 1) are comparable
+   results/verify_negative_tests.jsonl tiling#5: FAIL dims=[3, 3, 3] pieces=1 shapes=[(3, 3, 3)]
+       - only 1 box(es); a tiling needs at least two
+   results/verify_negative_tests.jsonl: 6 tiling(s), 6 distinct, all valid: False
+
+# finished 2026-12-20 15:02:39

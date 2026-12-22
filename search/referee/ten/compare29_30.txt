@@ -1,0 +1,3 @@
+n=29: authors program2 10-tile tilings 8, referee setsearch 8, identical True; Lean witness in set: True
+n=30: authors program2 10-tile tilings 56, referee setsearch 56, identical True; Lean witness in set: True
+witnesses-29-33.jsonl equals Lean witnesses: True [29, 30, 31, 32, 33]

@@ -1,0 +1,41 @@
+{
+  "name": "exact9-28",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "28",
+    "28",
+    "--seconds",
+    "1000",
+    "--exactly-k",
+    "9"
+  ],
+  "rc": 3,
+  "seconds": 1000.5534509581048,
+  "counts": {
+    "9": 12
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        28,
+        28,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 1795567616,
+      "tilings": 12,
+      "volume_prunes": 1263825240,
+      "shape_sets": 0,
+      "seconds": 1000.013044,
+      "nodes_per_second": 1795544.19,
+      "status": "incomplete"
+    }
+  ]
+}

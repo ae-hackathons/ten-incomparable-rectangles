@@ -1,0 +1,1 @@
+'AstraSquares.Exact.p28s87_packing' depends on axioms: [propext, Classical.choice, Quot.sound]

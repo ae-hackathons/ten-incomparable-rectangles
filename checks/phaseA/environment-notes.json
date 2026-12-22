@@ -1,0 +1,21 @@
+{
+  "start_utc": "2026-12-21T09:07:40Z",
+  "deadline_utc": "2026-12-21T12:07:40Z",
+  "initial_weekly_quota_percent": 37,
+  "quota_script_issue": "app-server cannot initialize sqlite state runtime in protected ~/.codex; read-only session rate-limit telemetry used as fallback",
+  "inherited_nice": 15,
+  "nice_issue": "nice -n 10 invokes setpriority and is denied; actual child nice remains 15, lower priority than 10",
+  "time_issue": "/usr/bin/time -l reports real/user/sys then exits 1 because sysctl kern.clockrate is denied; lean_child.py preserves Lean exit status and uses wait4 for peak RSS and CPU",
+  "monitor_issue": "ps executable denied; proc_listchildpids and proc_pidinfo monitor only descendants. proc_listchildpids returns a count, not bytes. Corrected before probe runs. Initial Check runner failed to monitor; initial child finished. Peak observed manually for the second Check process was 2803744768 bytes; its sampled-tree metric is invalid.",
+  "limits": {
+    "lean_processes": 2,
+    "guard_tree_rss_bytes": 6000000000,
+    "lean_memory_limit_MB": 5500,
+    "module_elapsed_limit_seconds": 600
+  },
+  "final_utc": "2026-12-21T10:11:13.139619+00:00",
+  "final_observed_weekly_percent": 39.0,
+  "final_audit": "PASS",
+  "retained_exact_modules": 34,
+  "optional_expansion_stop": "A cross-session SIGTERM was denied by the sandbox. CandidateExpand28 subsequently exited on its own with a simplifier step-limit error; no worker remains."
+}

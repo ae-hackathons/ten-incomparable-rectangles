@@ -1,0 +1,27 @@
+{
+  "29": {
+    "tilings_in_level": 8,
+    "all_checked": true,
+    "witness_source": "program2-complete"
+  },
+  "30": {
+    "tilings_in_level": 56,
+    "all_checked": true,
+    "witness_source": "program2-complete"
+  },
+  "31": {
+    "tilings_in_level": 24,
+    "all_checked": true,
+    "witness_source": "stretch"
+  },
+  "32": {
+    "tilings_in_level": 40,
+    "all_checked": true,
+    "witness_source": "stretch"
+  },
+  "33": {
+    "tilings_in_level": 24,
+    "all_checked": true,
+    "witness_source": "stretch"
+  }
+}

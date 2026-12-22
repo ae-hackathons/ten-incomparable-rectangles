@@ -1,0 +1,39 @@
+{
+  "name": "independent27",
+  "cmd": [
+    "../../../incomparable-cube/pilots/p02-independent-recheck/src/recheck",
+    "27",
+    "27",
+    "1",
+    "--print",
+    "--max-seconds",
+    "300"
+  ],
+  "rc": 0,
+  "seconds": 144.78225425002165,
+  "counts": {
+    "8": 16
+  },
+  "stats": [
+    {
+      "type": "summary",
+      "dims": [
+        27,
+        27,
+        1
+      ],
+      "mutate": 0,
+      "audit": 0,
+      "job": -1,
+      "shapes": 378,
+      "nodes": 46849954,
+      "solutions": 16,
+      "seconds": 144.39,
+      "complete": true,
+      "stopped_at_first": false,
+      "timed_out": false,
+      "no_volume_prune": 0,
+      "tie_last": 0
+    }
+  ]
+}

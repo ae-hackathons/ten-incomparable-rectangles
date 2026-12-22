@@ -1,0 +1,33 @@
+{
+  "frozen_defs_sha256": "be0d3874c85540325b1c96535bdfaf4393ea71680406640b2f3f5908abb3ffb5",
+  "axioms": {
+    "AstraSquares.tenFamily_is_tiling": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.ten_tiles_from_29": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenTilesFrom29_proved": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.ten_fits_flat_iff": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenFamily_covers": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenFamily_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenFamily_inside": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenFamily_incomparable": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenFamily_disjoint": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness29_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness29_is_tiling": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness30_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness30_is_tiling": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness31_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness31_is_tiling": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness32_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness32_is_tiling": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness33_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tenWitness33_is_tiling": "propext, Classical.choice, Quot.sound"
+  },
+  "source_hashes": {
+    "AstraSquares/TenStatement.lean": "a9be3e4a240c379d7c21977313d63cf4845065c5f56e7e827d82e69a549c1fde",
+    "AstraSquares/TenFamily.lean": "ee24f9b641f6bd7726e4e3023d86547b667327ccee90388ce84681eb0e92d101",
+    "AstraSquares/TenWitnesses.lean": "9ff35fcb61ae6871a60602d9751462d52407588f524afd51dd8a138b818de97d",
+    "AstraSquares/Ten.lean": "649a2a7cea88d42f05719ad4a5205b242d2c4d2664fe71782772b1fa1752c1f2",
+    "AstraSquares/TenAudit.lean": "92116a8957cf678eaa0ec11a73220d36ca03770fbfb83fc68557f83032f3e09e"
+  },
+  "imports_only_defs_and_ten_modules": true,
+  "prohibited_constructs": "none"
+}

@@ -1,0 +1,19 @@
+{
+  "program2_records": 64,
+  "program2_distinct": 64,
+  "program1_records": 32,
+  "per_piece_count": {
+    "8": {
+      "program2": 16,
+      "program1_orbit_expanded": 16,
+      "identical": true
+    },
+    "9": {
+      "program2": 48,
+      "program1_orbit_expanded": 48,
+      "identical": true
+    }
+  },
+  "all_identical": true,
+  "ten_tile_tilings_program2": 0
+}

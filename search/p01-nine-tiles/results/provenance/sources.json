@@ -1,0 +1,30 @@
+{
+  "files": [
+    {
+      "path": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p01-nine-tiles/PLAN.md",
+      "sha256": "932855d12d6e339551356a054f102e7f94200148db1c00a671484e6e281fa0cb"
+    },
+    {
+      "path": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p01-nine-tiles/src/incomp.c",
+      "sha256": "5f6ebc89a885c8d6927aff5b83d2682bc97f2b548840bfa7563921acd3dcbc43"
+    },
+    {
+      "path": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-squares/pilots/p01-nine-tiles/src/incomp-original.c",
+      "sha256": "c6afd7890e295ff743719cf55e21d3d6b9fd35d89094a0957c983991c213341c"
+    },
+    {
+      "path": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p01-exact-search/src/incomp.c",
+      "sha256": "c6afd7890e295ff743719cf55e21d3d6b9fd35d89094a0957c983991c213341c"
+    },
+    {
+      "path": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/directions/incomparable-cube/pilots/p02-independent-recheck/src/recheck.c",
+      "sha256": "e64ec979eaa91488a7377008ff268ed7e954eab2007b7d4df9475682f36d53a5"
+    },
+    {
+      "path": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/lean-squares/AstraMath/Incomparable/Defs.lean",
+      "sha256": "be0d3874c85540325b1c96535bdfaf4393ea71680406640b2f3f5908abb3ffb5"
+    }
+  ],
+  "revision": "7250637845777c8e8198ec094e03042527f288b7",
+  "revision_error": ""
+}

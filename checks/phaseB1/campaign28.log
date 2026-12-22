@@ -1,0 +1,790 @@
+801 modules, 8 already built, 793 to build, 36307242 C nodes to check
+{"module": "AstraSquares.Exact.Pack28.S2Defs", "exit_code": 0, "elapsed_wall": 6.046816375106573, "stop_reason": null, "cpu": 3.53, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S1Defs", "exit_code": 0, "elapsed_wall": 6.051006000023335, "stop_reason": null, "cpu": 3.75, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S4Defs", "exit_code": 0, "elapsed_wall": 6.048730958020315, "stop_reason": null, "cpu": 3.76, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S3Defs", "exit_code": 0, "elapsed_wall": 6.0560705829411745, "stop_reason": null, "cpu": 3.53, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S5Defs", "exit_code": 0, "elapsed_wall": 6.05058979219757, "stop_reason": null, "cpu": 3.59, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S6Defs", "exit_code": 0, "elapsed_wall": 6.050305958837271, "stop_reason": null, "cpu": 3.85, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S8Defs", "exit_code": 0, "elapsed_wall": 6.053580082952976, "stop_reason": null, "cpu": 3.74, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S7Defs", "exit_code": 0, "elapsed_wall": 6.053472707979381, "stop_reason": null, "cpu": 3.52, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S9Defs", "exit_code": 0, "elapsed_wall": 6.038071000017226, "stop_reason": null, "cpu": 3.45, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S10Defs", "exit_code": 0, "elapsed_wall": 6.044603209011257, "stop_reason": null, "cpu": 3.68, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S11Defs", "exit_code": 0, "elapsed_wall": 7.067734875017777, "stop_reason": null, "cpu": 3.98, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S12Defs", "exit_code": 0, "elapsed_wall": 7.064321666024625, "stop_reason": null, "cpu": 3.71, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S15Defs", "exit_code": 0, "elapsed_wall": 6.043226167093962, "stop_reason": null, "cpu": 4.21, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S13Defs", "exit_code": 0, "elapsed_wall": 6.044082541950047, "stop_reason": null, "cpu": 4.18, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S16Defs", "exit_code": 0, "elapsed_wall": 6.043353540822864, "stop_reason": null, "cpu": 3.75, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S17Defs", "exit_code": 0, "elapsed_wall": 6.043255374999717, "stop_reason": null, "cpu": 3.52, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S19Defs", "exit_code": 0, "elapsed_wall": 6.042859834153205, "stop_reason": null, "cpu": 3.78, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S18Defs", "exit_code": 0, "elapsed_wall": 6.051320540951565, "stop_reason": null, "cpu": 3.57, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S20Defs", "exit_code": 0, "elapsed_wall": 6.034548124996945, "stop_reason": null, "cpu": 3.76, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S21Defs", "exit_code": 0, "elapsed_wall": 6.035573665983975, "stop_reason": null, "cpu": 3.53, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S22Defs", "exit_code": 0, "elapsed_wall": 6.0300630000419915, "stop_reason": null, "cpu": 3.49, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S23Defs", "exit_code": 0, "elapsed_wall": 6.028809417039156, "stop_reason": null, "cpu": 3.68, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S25Defs", "exit_code": 0, "elapsed_wall": 7.034744208212942, "stop_reason": null, "cpu": 3.97, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S24Defs", "exit_code": 0, "elapsed_wall": 7.050703957909718, "stop_reason": null, "cpu": 4.04, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S26Defs", "exit_code": 0, "elapsed_wall": 6.029966041911393, "stop_reason": null, "cpu": 4.08, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S27Defs", "exit_code": 0, "elapsed_wall": 6.030246458016336, "stop_reason": null, "cpu": 3.81, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S28Defs", "exit_code": 0, "elapsed_wall": 7.029526583850384, "stop_reason": null, "cpu": 4.16, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S29Defs", "exit_code": 0, "elapsed_wall": 7.024906541919336, "stop_reason": null, "cpu": 3.93, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S30Defs", "exit_code": 0, "elapsed_wall": 6.032685082871467, "stop_reason": null, "cpu": 4.11, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S31Defs", "exit_code": 0, "elapsed_wall": 6.036055540898815, "stop_reason": null, "cpu": 3.8, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S32Defs", "exit_code": 0, "elapsed_wall": 8.04017591685988, "stop_reason": null, "cpu": 4.31, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S33Defs", "exit_code": 0, "elapsed_wall": 8.029225958045572, "stop_reason": null, "cpu": 4.01, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S34Defs", "exit_code": 0, "elapsed_wall": 8.036682208068669, "stop_reason": null, "cpu": 4.49, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S35Defs", "exit_code": 0, "elapsed_wall": 8.037864916957915, "stop_reason": null, "cpu": 4.15, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S36Defs", "exit_code": 0, "elapsed_wall": 6.030908500077203, "stop_reason": null, "cpu": 3.72, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S37Defs", "exit_code": 0, "elapsed_wall": 6.024203917011619, "stop_reason": null, "cpu": 4.02, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S39Defs", "exit_code": 0, "elapsed_wall": 8.024306708015501, "stop_reason": null, "cpu": 4.35, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S38Defs", "exit_code": 0, "elapsed_wall": 8.041511832969263, "stop_reason": null, "cpu": 3.97, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S40Defs", "exit_code": 0, "elapsed_wall": 11.041437915991992, "stop_reason": null, "cpu": 4.35, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S41Defs", "exit_code": 0, "elapsed_wall": 11.044110333779827, "stop_reason": null, "cpu": 4.24, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S42Defs", "exit_code": 0, "elapsed_wall": 6.030175291001797, "stop_reason": null, "cpu": 4.22, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S43Defs", "exit_code": 0, "elapsed_wall": 6.0331363750156015, "stop_reason": null, "cpu": 3.95, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S44Defs", "exit_code": 0, "elapsed_wall": 6.037908416939899, "stop_reason": null, "cpu": 4.18, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S45Defs", "exit_code": 0, "elapsed_wall": 6.027652208926156, "stop_reason": null, "cpu": 3.89, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S46Defs", "exit_code": 0, "elapsed_wall": 6.0286700839642435, "stop_reason": null, "cpu": 4.0, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S47Defs", "exit_code": 0, "elapsed_wall": 6.029963791836053, "stop_reason": null, "cpu": 4.25, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S48Defs", "exit_code": 0, "elapsed_wall": 9.032330832909793, "stop_reason": null, "cpu": 4.38, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S49Defs", "exit_code": 0, "elapsed_wall": 9.0387547921855, "stop_reason": null, "cpu": 4.18, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S50Defs", "exit_code": 0, "elapsed_wall": 9.03856416605413, "stop_reason": null, "cpu": 4.27, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S52Defs", "exit_code": 0, "elapsed_wall": 9.039527457905933, "stop_reason": null, "cpu": 4.43, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S53Defs", "exit_code": 0, "elapsed_wall": 7.0309861660934985, "stop_reason": null, "cpu": 4.33, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S54Defs", "exit_code": 0, "elapsed_wall": 7.030014249961823, "stop_reason": null, "cpu": 4.0, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S55Defs", "exit_code": 0, "elapsed_wall": 7.033402625005692, "stop_reason": null, "cpu": 4.07, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S56Defs", "exit_code": 0, "elapsed_wall": 7.034887250047177, "stop_reason": null, "cpu": 4.32, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S57Defs", "exit_code": 0, "elapsed_wall": 7.026850207941607, "stop_reason": null, "cpu": 4.38, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S58Defs", "exit_code": 0, "elapsed_wall": 7.028536333935335, "stop_reason": null, "cpu": 4.12, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S59Defs", "exit_code": 0, "elapsed_wall": 7.031177041120827, "stop_reason": null, "cpu": 4.42, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S60Defs", "exit_code": 0, "elapsed_wall": 7.02828050008975, "stop_reason": null, "cpu": 4.1, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S61Defs", "exit_code": 0, "elapsed_wall": 7.027393291937187, "stop_reason": null, "cpu": 4.1, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S62Defs", "exit_code": 0, "elapsed_wall": 7.022733874851838, "stop_reason": null, "cpu": 4.42, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S63Defs", "exit_code": 0, "elapsed_wall": 7.032455499982461, "stop_reason": null, "cpu": 4.54, "rss_gb": 3.466}
+{"module": "AstraSquares.Exact.Pack28.S64Defs", "exit_code": 0, "elapsed_wall": 7.021849208045751, "stop_reason": null, "cpu": 4.19, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S65Defs", "exit_code": 0, "elapsed_wall": 8.031532292021438, "stop_reason": null, "cpu": 4.4, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S66Defs", "exit_code": 0, "elapsed_wall": 8.037230541929603, "stop_reason": null, "cpu": 4.66, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S67Defs", "exit_code": 0, "elapsed_wall": 7.037847667001188, "stop_reason": null, "cpu": 4.26, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S68Defs", "exit_code": 0, "elapsed_wall": 7.035199707839638, "stop_reason": null, "cpu": 4.59, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S69Defs", "exit_code": 0, "elapsed_wall": 8.033226958010346, "stop_reason": null, "cpu": 4.41, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S70Defs", "exit_code": 0, "elapsed_wall": 8.039087750017643, "stop_reason": null, "cpu": 4.73, "rss_gb": 3.466}
+{"module": "AstraSquares.Exact.Pack28.S72Defs", "exit_code": 0, "elapsed_wall": 7.02123299986124, "stop_reason": null, "cpu": 4.32, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S71Defs", "exit_code": 0, "elapsed_wall": 7.037796917138621, "stop_reason": null, "cpu": 4.64, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S74Defs", "exit_code": 0, "elapsed_wall": 7.036393166985363, "stop_reason": null, "cpu": 4.39, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S73Defs", "exit_code": 0, "elapsed_wall": 7.035390167031437, "stop_reason": null, "cpu": 4.73, "rss_gb": 3.466}
+{"module": "AstraSquares.Exact.Pack28.S76Defs", "exit_code": 0, "elapsed_wall": 7.033796250121668, "stop_reason": null, "cpu": 4.76, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S75Defs", "exit_code": 0, "elapsed_wall": 7.039712790865451, "stop_reason": null, "cpu": 4.44, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S77Defs", "exit_code": 0, "elapsed_wall": 7.031385124893859, "stop_reason": null, "cpu": 4.44, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S78Defs", "exit_code": 0, "elapsed_wall": 7.034724666038528, "stop_reason": null, "cpu": 4.8, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S79Defs", "exit_code": 0, "elapsed_wall": 7.041949042119086, "stop_reason": null, "cpu": 4.53, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S80Defs", "exit_code": 0, "elapsed_wall": 7.0386812498327345, "stop_reason": null, "cpu": 4.79, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S81Defs", "exit_code": 0, "elapsed_wall": 7.030231083044782, "stop_reason": null, "cpu": 4.42, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S82Defs", "exit_code": 0, "elapsed_wall": 7.027774999849498, "stop_reason": null, "cpu": 4.83, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S84Defs", "exit_code": 0, "elapsed_wall": 7.034239709144458, "stop_reason": null, "cpu": 4.8, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S83Defs", "exit_code": 0, "elapsed_wall": 7.036953124916181, "stop_reason": null, "cpu": 4.41, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S86Defs", "exit_code": 0, "elapsed_wall": 7.030571874929592, "stop_reason": null, "cpu": 4.83, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S85Defs", "exit_code": 0, "elapsed_wall": 7.034319875063375, "stop_reason": null, "cpu": 4.51, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S87Defs", "exit_code": 0, "elapsed_wall": 7.035113832913339, "stop_reason": null, "cpu": 4.44, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S88Defs", "exit_code": 0, "elapsed_wall": 7.035326167009771, "stop_reason": null, "cpu": 4.82, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S90Defs", "exit_code": 0, "elapsed_wall": 7.0256557911634445, "stop_reason": null, "cpu": 4.82, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S89Defs", "exit_code": 0, "elapsed_wall": 7.028965000063181, "stop_reason": null, "cpu": 4.57, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S91Defs", "exit_code": 0, "elapsed_wall": 9.039541665930301, "stop_reason": null, "cpu": 4.81, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S92Defs", "exit_code": 0, "elapsed_wall": 9.03652900015004, "stop_reason": null, "cpu": 4.82, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S93Defs", "exit_code": 0, "elapsed_wall": 7.030008458998054, "stop_reason": null, "cpu": 4.78, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S94Defs", "exit_code": 0, "elapsed_wall": 7.033287749858573, "stop_reason": null, "cpu": 4.4, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S95Defs", "exit_code": 0, "elapsed_wall": 9.045613541966304, "stop_reason": null, "cpu": 4.79, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S96Defs", "exit_code": 0, "elapsed_wall": 9.042094707954675, "stop_reason": null, "cpu": 5.12, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S97Defs", "exit_code": 0, "elapsed_wall": 9.03940225020051, "stop_reason": null, "cpu": 4.74, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S98Defs", "exit_code": 0, "elapsed_wall": 9.04884058306925, "stop_reason": null, "cpu": 4.82, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S99Defs", "exit_code": 0, "elapsed_wall": 7.0431978749111295, "stop_reason": null, "cpu": 4.67, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S100Defs", "exit_code": 0, "elapsed_wall": 7.033856249880046, "stop_reason": null, "cpu": 4.59, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S101Defs", "exit_code": 0, "elapsed_wall": 8.028027167078108, "stop_reason": null, "cpu": 4.62, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S102Defs", "exit_code": 0, "elapsed_wall": 8.036333415890113, "stop_reason": null, "cpu": 4.88, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S103Defs", "exit_code": 0, "elapsed_wall": 7.032343500060961, "stop_reason": null, "cpu": 4.84, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S104Defs", "exit_code": 0, "elapsed_wall": 7.037197791971266, "stop_reason": null, "cpu": 4.43, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S105Defs", "exit_code": 0, "elapsed_wall": 7.037594750057906, "stop_reason": null, "cpu": 4.84, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S106Defs", "exit_code": 0, "elapsed_wall": 7.043595625087619, "stop_reason": null, "cpu": 4.46, "rss_gb": 3.467}
+{"module": "AstraSquares.Exact.Pack28.S107Defs", "exit_code": 0, "elapsed_wall": 9.033436666009948, "stop_reason": null, "cpu": 5.06, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S108Defs", "exit_code": 0, "elapsed_wall": 9.039855499984697, "stop_reason": null, "cpu": 4.68, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S109Defs", "exit_code": 0, "elapsed_wall": 9.03586983284913, "stop_reason": null, "cpu": 4.98, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S110Defs", "exit_code": 0, "elapsed_wall": 9.034413374960423, "stop_reason": null, "cpu": 4.78, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S111Defs", "exit_code": 0, "elapsed_wall": 9.045985833043233, "stop_reason": null, "cpu": 4.95, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S112Defs", "exit_code": 0, "elapsed_wall": 9.03534479206428, "stop_reason": null, "cpu": 4.67, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S113Defs", "exit_code": 0, "elapsed_wall": 9.042590416967869, "stop_reason": null, "cpu": 5.02, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S114Defs", "exit_code": 0, "elapsed_wall": 9.038355957949534, "stop_reason": null, "cpu": 4.64, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S115Defs", "exit_code": 0, "elapsed_wall": 7.034208040917292, "stop_reason": null, "cpu": 4.82, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S116Defs", "exit_code": 0, "elapsed_wall": 7.034816958941519, "stop_reason": null, "cpu": 4.49, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S117Defs", "exit_code": 0, "elapsed_wall": 8.036160457879305, "stop_reason": null, "cpu": 4.91, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S118Defs", "exit_code": 0, "elapsed_wall": 8.03675612481311, "stop_reason": null, "cpu": 4.58, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S119Defs", "exit_code": 0, "elapsed_wall": 12.046502749901265, "stop_reason": null, "cpu": 5.04, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S120Defs", "exit_code": 0, "elapsed_wall": 12.04008008283563, "stop_reason": null, "cpu": 4.96, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S121Defs", "exit_code": 0, "elapsed_wall": 7.030120874987915, "stop_reason": null, "cpu": 4.77, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S122Defs", "exit_code": 0, "elapsed_wall": 7.024202417116612, "stop_reason": null, "cpu": 4.42, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S124Defs", "exit_code": 0, "elapsed_wall": 7.033724959008396, "stop_reason": null, "cpu": 4.84, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S123Defs", "exit_code": 0, "elapsed_wall": 7.03822366707027, "stop_reason": null, "cpu": 4.48, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S125Defs", "exit_code": 0, "elapsed_wall": 7.036873083095998, "stop_reason": null, "cpu": 4.55, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S126Defs", "exit_code": 0, "elapsed_wall": 7.036775083048269, "stop_reason": null, "cpu": 4.55, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S128Defs", "exit_code": 0, "elapsed_wall": 9.034864583052695, "stop_reason": null, "cpu": 4.62, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S127Defs", "exit_code": 0, "elapsed_wall": 9.04046183405444, "stop_reason": null, "cpu": 5.02, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S129Defs", "exit_code": 0, "elapsed_wall": 7.032057208009064, "stop_reason": null, "cpu": 4.8, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S130Defs", "exit_code": 0, "elapsed_wall": 7.032104250043631, "stop_reason": null, "cpu": 4.41, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S131Defs", "exit_code": 0, "elapsed_wall": 7.04704499989748, "stop_reason": null, "cpu": 4.47, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S132Defs", "exit_code": 0, "elapsed_wall": 7.048196875024587, "stop_reason": null, "cpu": 4.78, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S134Defs", "exit_code": 0, "elapsed_wall": 7.0406186250038445, "stop_reason": null, "cpu": 4.36, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S133Defs", "exit_code": 0, "elapsed_wall": 7.0530172497965395, "stop_reason": null, "cpu": 4.77, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S136Defs", "exit_code": 0, "elapsed_wall": 7.0454822920728475, "stop_reason": null, "cpu": 4.8, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S135Defs", "exit_code": 0, "elapsed_wall": 8.0483022921253, "stop_reason": null, "cpu": 4.45, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S137Defs", "exit_code": 0, "elapsed_wall": 6.042243416886777, "stop_reason": null, "cpu": 4.55, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S138Defs", "exit_code": 0, "elapsed_wall": 6.049565540859476, "stop_reason": null, "cpu": 4.5, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S139Defs", "exit_code": 0, "elapsed_wall": 6.03364483313635, "stop_reason": null, "cpu": 4.46, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S140Defs", "exit_code": 0, "elapsed_wall": 6.042128291912377, "stop_reason": null, "cpu": 4.47, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S141Defs", "exit_code": 0, "elapsed_wall": 6.0338838750030845, "stop_reason": null, "cpu": 4.51, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S142Defs", "exit_code": 0, "elapsed_wall": 6.041798542020842, "stop_reason": null, "cpu": 4.43, "rss_gb": 3.472}
+{"module": "AstraSquares.Exact.Pack28.S143Defs", "exit_code": 0, "elapsed_wall": 6.054463458014652, "stop_reason": null, "cpu": 4.48, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S144Defs", "exit_code": 0, "elapsed_wall": 6.049081375123933, "stop_reason": null, "cpu": 4.51, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S145Defs", "exit_code": 0, "elapsed_wall": 7.028235458070412, "stop_reason": null, "cpu": 4.7, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S146Defs", "exit_code": 0, "elapsed_wall": 9.06911591696553, "stop_reason": null, "cpu": 4.99, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S147Defs", "exit_code": 0, "elapsed_wall": 6.050764542073011, "stop_reason": null, "cpu": 4.2, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S148Defs", "exit_code": 0, "elapsed_wall": 5.0420343328733, "stop_reason": null, "cpu": 4.11, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S149Defs", "exit_code": 0, "elapsed_wall": 5.047089374857023, "stop_reason": null, "cpu": 4.11, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S150Defs", "exit_code": 0, "elapsed_wall": 6.057126791914925, "stop_reason": null, "cpu": 4.29, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S151Defs", "exit_code": 0, "elapsed_wall": 5.046810542000458, "stop_reason": null, "cpu": 4.17, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S152Defs", "exit_code": 0, "elapsed_wall": 6.043202833971009, "stop_reason": null, "cpu": 4.29, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S153Defs", "exit_code": 0, "elapsed_wall": 6.0507910419255495, "stop_reason": null, "cpu": 4.24, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S154Defs", "exit_code": 0, "elapsed_wall": 5.034742875024676, "stop_reason": null, "cpu": 4.06, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S155Defs", "exit_code": 0, "elapsed_wall": 5.052519583143294, "stop_reason": null, "cpu": 4.21, "rss_gb": 3.471}
+{"module": "AstraSquares.Exact.Pack28.S156Defs", "exit_code": 0, "elapsed_wall": 6.048576791072264, "stop_reason": null, "cpu": 4.27, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S157Defs", "exit_code": 0, "elapsed_wall": 6.047283250140026, "stop_reason": null, "cpu": 4.19, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S158Defs", "exit_code": 0, "elapsed_wall": 8.054426500108093, "stop_reason": null, "cpu": 4.67, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S159Defs", "exit_code": 0, "elapsed_wall": 7.0377290840260684, "stop_reason": null, "cpu": 4.45, "rss_gb": 3.472}
+{"module": "AstraSquares.Exact.Pack28.S160Defs", "exit_code": 0, "elapsed_wall": 6.045230041956529, "stop_reason": null, "cpu": 4.34, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S161Defs", "exit_code": 0, "elapsed_wall": 6.057471624808386, "stop_reason": null, "cpu": 4.29, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S162Defs", "exit_code": 0, "elapsed_wall": 6.021056666970253, "stop_reason": null, "cpu": 4.41, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S163Defs", "exit_code": 0, "elapsed_wall": 6.048052500002086, "stop_reason": null, "cpu": 4.32, "rss_gb": 3.472}
+{"module": "AstraSquares.Exact.Pack28.S164Defs", "exit_code": 0, "elapsed_wall": 6.047364083817229, "stop_reason": null, "cpu": 4.43, "rss_gb": 3.47}
+{"module": "AstraSquares.Exact.Pack28.S165Defs", "exit_code": 0, "elapsed_wall": 7.06013720901683, "stop_reason": null, "cpu": 4.55, "rss_gb": 3.468}
+{"module": "AstraSquares.Exact.Pack28.S166Defs", "exit_code": 0, "elapsed_wall": 9.053063583793119, "stop_reason": null, "cpu": 4.94, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S167Defs", "exit_code": 0, "elapsed_wall": 11.060753874946386, "stop_reason": null, "cpu": 5.09, "rss_gb": 3.469}
+{"module": "AstraSquares.Exact.Pack28.S138M00", "exit_code": 0, "elapsed_wall": 242.8716183330398, "stop_reason": null, "cpu": 233.06, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S40M01", "exit_code": 0, "elapsed_wall": 240.7408643749077, "stop_reason": null, "cpu": 233.06, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S154M01", "exit_code": 0, "elapsed_wall": 232.98631549999118, "stop_reason": null, "cpu": 226.02, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S144M00", "exit_code": 0, "elapsed_wall": 237.89754812512547, "stop_reason": null, "cpu": 230.18, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S43M01", "exit_code": 0, "elapsed_wall": 236.95356354210526, "stop_reason": null, "cpu": 229.46, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S124M01", "exit_code": 0, "elapsed_wall": 233.89606841700152, "stop_reason": null, "cpu": 227.81, "rss_gb": 4.855}
+{"module": "AstraSquares.Exact.Pack28.S98M01", "exit_code": 0, "elapsed_wall": 235.89638591604307, "stop_reason": null, "cpu": 229.77, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S7M01", "exit_code": 0, "elapsed_wall": 233.84703683387488, "stop_reason": null, "cpu": 228.32, "rss_gb": 4.922}
+{"module": "AstraSquares.Exact.Pack28.S152M01", "exit_code": 0, "elapsed_wall": 234.86453925003298, "stop_reason": null, "cpu": 227.49, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S102M01", "exit_code": 0, "elapsed_wall": 233.88874841690995, "stop_reason": null, "cpu": 226.73, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S38M01", "exit_code": 0, "elapsed_wall": 235.85886512510478, "stop_reason": null, "cpu": 227.66, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S49M01", "exit_code": 0, "elapsed_wall": 239.93824095791206, "stop_reason": null, "cpu": 230.87, "rss_gb": 4.788}
+{"module": "AstraSquares.Exact.Pack28.S129M00", "exit_code": 0, "elapsed_wall": 233.79321783292107, "stop_reason": null, "cpu": 227.65, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S141M01", "exit_code": 0, "elapsed_wall": 243.8620599170681, "stop_reason": null, "cpu": 238.29, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S35M00", "exit_code": 0, "elapsed_wall": 236.92881258297712, "stop_reason": null, "cpu": 230.03, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S67M00", "exit_code": 0, "elapsed_wall": 237.90836995909922, "stop_reason": null, "cpu": 231.08, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S24M01", "exit_code": 0, "elapsed_wall": 229.80672829109244, "stop_reason": null, "cpu": 223.61, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S42M00", "exit_code": 0, "elapsed_wall": 227.77702537481673, "stop_reason": null, "cpu": 221.62, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S27M01", "exit_code": 0, "elapsed_wall": 254.32086350000463, "stop_reason": null, "cpu": 240.55, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S32M00", "exit_code": 0, "elapsed_wall": 262.3585540410131, "stop_reason": null, "cpu": 246.17, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S156M01", "exit_code": 0, "elapsed_wall": 263.3167295840103, "stop_reason": null, "cpu": 242.87, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S42M01", "exit_code": 0, "elapsed_wall": 267.3267919579521, "stop_reason": null, "cpu": 244.6, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S118M01", "exit_code": 0, "elapsed_wall": 259.8530735829845, "stop_reason": null, "cpu": 237.85, "rss_gb": 4.788}
+{"module": "AstraSquares.Exact.Pack28.S26M01", "exit_code": 0, "elapsed_wall": 258.93265533284284, "stop_reason": null, "cpu": 238.32, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S3M01", "exit_code": 0, "elapsed_wall": 266.2713070830796, "stop_reason": null, "cpu": 240.45, "rss_gb": 4.876}
+{"module": "AstraSquares.Exact.Pack28.S147M01", "exit_code": 0, "elapsed_wall": 258.28018937492743, "stop_reason": null, "cpu": 233.95, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S78M00", "exit_code": 0, "elapsed_wall": 265.3249658748973, "stop_reason": null, "cpu": 239.28, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S84M00", "exit_code": 0, "elapsed_wall": 258.3702890840359, "stop_reason": null, "cpu": 233.92, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S59M00", "exit_code": 0, "elapsed_wall": 263.4311579170171, "stop_reason": null, "cpu": 237.75, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S94M00", "exit_code": 0, "elapsed_wall": 256.3255374580622, "stop_reason": null, "cpu": 234.39, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S97M01", "exit_code": 0, "elapsed_wall": 256.2126002921723, "stop_reason": null, "cpu": 237.98, "rss_gb": 4.889}
+{"module": "AstraSquares.Exact.Pack28.S92M00", "exit_code": 0, "elapsed_wall": 257.29045825009234, "stop_reason": null, "cpu": 238.05, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S148M00", "exit_code": 0, "elapsed_wall": 247.07814587512985, "stop_reason": null, "cpu": 237.87, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S44M00", "exit_code": 0, "elapsed_wall": 254.04054733319208, "stop_reason": null, "cpu": 243.33, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S117M00", "exit_code": 0, "elapsed_wall": 238.99108908418566, "stop_reason": null, "cpu": 232.18, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S107M00", "exit_code": 0, "elapsed_wall": 241.96332537499256, "stop_reason": null, "cpu": 234.73, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S124M00", "exit_code": 0, "elapsed_wall": 234.9800563750323, "stop_reason": null, "cpu": 226.4, "rss_gb": 4.718}
+{"module": "AstraSquares.Exact.Pack28.S12M00", "exit_code": 0, "elapsed_wall": 236.9127775831148, "stop_reason": null, "cpu": 227.83, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S142M01", "exit_code": 0, "elapsed_wall": 230.6540787499398, "stop_reason": null, "cpu": 223.74, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S112M00", "exit_code": 0, "elapsed_wall": 238.72122225002386, "stop_reason": null, "cpu": 231.94, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S12M01", "exit_code": 0, "elapsed_wall": 232.73340845806524, "stop_reason": null, "cpu": 224.7, "rss_gb": 4.849}
+{"module": "AstraSquares.Exact.Pack28.S104M01", "exit_code": 0, "elapsed_wall": 227.73534979205579, "stop_reason": null, "cpu": 221.91, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S136M01", "exit_code": 0, "elapsed_wall": 226.86797658284195, "stop_reason": null, "cpu": 219.26, "rss_gb": 4.823}
+{"module": "AstraSquares.Exact.Pack28.S99M00", "exit_code": 0, "elapsed_wall": 228.83092637499794, "stop_reason": null, "cpu": 221.02, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S73M00", "exit_code": 0, "elapsed_wall": 224.79816975002177, "stop_reason": null, "cpu": 218.98, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S8M00", "exit_code": 0, "elapsed_wall": 227.87663512513973, "stop_reason": null, "cpu": 222.13, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S55M00", "exit_code": 0, "elapsed_wall": 229.80711958301254, "stop_reason": null, "cpu": 221.64, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S112M01", "exit_code": 0, "elapsed_wall": 238.89204300008714, "stop_reason": null, "cpu": 230.37, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S136M00", "exit_code": 0, "elapsed_wall": 222.80470320791937, "stop_reason": null, "cpu": 217.08, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S103M00", "exit_code": 0, "elapsed_wall": 226.7904417088721, "stop_reason": null, "cpu": 220.5, "rss_gb": 4.748}
+{"module": "AstraSquares.Exact.Pack28.S105M00", "exit_code": 0, "elapsed_wall": 226.88735537487082, "stop_reason": null, "cpu": 220.93, "rss_gb": 4.759}
+{"module": "AstraSquares.Exact.Pack28.S161M01", "exit_code": 0, "elapsed_wall": 226.79170237481594, "stop_reason": null, "cpu": 220.56, "rss_gb": 4.822}
+{"module": "AstraSquares.Exact.Pack28.S31M00", "exit_code": 0, "elapsed_wall": 236.80829258286394, "stop_reason": null, "cpu": 230.48, "rss_gb": 4.778}
+{"module": "AstraSquares.Exact.Pack28.S24M00", "exit_code": 0, "elapsed_wall": 242.8503042079974, "stop_reason": null, "cpu": 236.43, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S117M01", "exit_code": 0, "elapsed_wall": 240.92598441592418, "stop_reason": null, "cpu": 234.56, "rss_gb": 4.8}
+{"module": "AstraSquares.Exact.Pack28.S62M00", "exit_code": 0, "elapsed_wall": 240.96781620918773, "stop_reason": null, "cpu": 234.51, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S8M01", "exit_code": 0, "elapsed_wall": 241.90777970803902, "stop_reason": null, "cpu": 235.47, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S138M01", "exit_code": 0, "elapsed_wall": 238.9315997499507, "stop_reason": null, "cpu": 232.44, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S131M01", "exit_code": 0, "elapsed_wall": 237.89886920899153, "stop_reason": null, "cpu": 230.43, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S4M01", "exit_code": 0, "elapsed_wall": 243.91308512492105, "stop_reason": null, "cpu": 236.23, "rss_gb": 4.846}
+{"module": "AstraSquares.Exact.Pack28.S90M00", "exit_code": 0, "elapsed_wall": 243.94709762488492, "stop_reason": null, "cpu": 237.11, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S43M00", "exit_code": 0, "elapsed_wall": 245.98029450001195, "stop_reason": null, "cpu": 238.71, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S10M01", "exit_code": 0, "elapsed_wall": 247.96264849998988, "stop_reason": null, "cpu": 239.03, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S155M01", "exit_code": 0, "elapsed_wall": 261.1003697090782, "stop_reason": null, "cpu": 251.63, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S159M00", "exit_code": 0, "elapsed_wall": 243.963504208019, "stop_reason": null, "cpu": 236.42, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S20M00", "exit_code": 0, "elapsed_wall": 249.0701903749723, "stop_reason": null, "cpu": 241.82, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S155M00", "exit_code": 0, "elapsed_wall": 253.08431804087013, "stop_reason": null, "cpu": 243.81, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S21M01", "exit_code": 0, "elapsed_wall": 245.94457737519406, "stop_reason": null, "cpu": 237.79, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S154M00", "exit_code": 0, "elapsed_wall": 228.7929835410323, "stop_reason": null, "cpu": 223.15, "rss_gb": 4.754}
+{"module": "AstraSquares.Exact.Pack28.S75M01", "exit_code": 0, "elapsed_wall": 231.85849012504332, "stop_reason": null, "cpu": 226.23, "rss_gb": 4.844}
+{"module": "AstraSquares.Exact.Pack28.S167M00", "exit_code": 0, "elapsed_wall": 224.8630129590165, "stop_reason": null, "cpu": 218.59, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S156M00", "exit_code": 0, "elapsed_wall": 229.81811958295293, "stop_reason": null, "cpu": 223.09, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S60M00", "exit_code": 0, "elapsed_wall": 227.7623823750764, "stop_reason": null, "cpu": 221.49, "rss_gb": 4.812}
+{"module": "AstraSquares.Exact.Pack28.S108M00", "exit_code": 0, "elapsed_wall": 227.80273016612045, "stop_reason": null, "cpu": 220.16, "rss_gb": 4.921}
+{"module": "AstraSquares.Exact.Pack28.S22M01", "exit_code": 0, "elapsed_wall": 231.8176360828802, "stop_reason": null, "cpu": 225.15, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S29M01", "exit_code": 0, "elapsed_wall": 229.71609829203226, "stop_reason": null, "cpu": 221.74, "rss_gb": 4.831}
+{"module": "AstraSquares.Exact.Pack28.S132M00", "exit_code": 0, "elapsed_wall": 261.3317283329088, "stop_reason": null, "cpu": 244.6, "rss_gb": 4.788}
+{"module": "AstraSquares.Exact.Pack28.S25M00", "exit_code": 0, "elapsed_wall": 272.3308886671439, "stop_reason": null, "cpu": 250.05, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S37M01", "exit_code": 0, "elapsed_wall": 280.17682225001045, "stop_reason": null, "cpu": 243.79, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S100M00", "exit_code": 0, "elapsed_wall": 281.19628458400257, "stop_reason": null, "cpu": 243.12, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S164M01", "exit_code": 0, "elapsed_wall": 279.0535008748993, "stop_reason": null, "cpu": 246.75, "rss_gb": 4.859}
+{"module": "AstraSquares.Exact.Pack28.S58M00", "exit_code": 0, "elapsed_wall": 260.89441995788366, "stop_reason": null, "cpu": 237.02, "rss_gb": 4.855}
+{"module": "AstraSquares.Exact.Pack28.S166M01", "exit_code": 0, "elapsed_wall": 243.02607941697352, "stop_reason": null, "cpu": 235.0, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S148M01", "exit_code": 0, "elapsed_wall": 243.97791433287784, "stop_reason": null, "cpu": 235.46, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S4M00", "exit_code": 0, "elapsed_wall": 243.8287565407809, "stop_reason": null, "cpu": 229.17, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S153M00", "exit_code": 0, "elapsed_wall": 234.9836809169501, "stop_reason": null, "cpu": 219.39, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S128M00", "exit_code": 0, "elapsed_wall": 299.24683716590516, "stop_reason": null, "cpu": 232.27, "rss_gb": 4.818}
+{"module": "AstraSquares.Exact.Pack28.S106M00", "exit_code": 0, "elapsed_wall": 399.97099537495524, "stop_reason": null, "cpu": 283.68, "rss_gb": 4.775}
+{"module": "AstraSquares.Exact.Pack28.S2M00", "exit_code": 0, "elapsed_wall": 447.3343026249204, "stop_reason": null, "cpu": 334.57, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S150M01", "exit_code": 0, "elapsed_wall": 339.17657804186456, "stop_reason": null, "cpu": 279.84, "rss_gb": 4.919}
+{"module": "AstraSquares.Exact.Pack28.S126M00", "exit_code": 0, "elapsed_wall": 255.24902229197323, "stop_reason": null, "cpu": 238.42, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S48M00", "exit_code": 0, "elapsed_wall": 259.2268274589442, "stop_reason": null, "cpu": 241.47, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S30M00", "exit_code": 0, "elapsed_wall": 476.426187624922, "stop_reason": null, "cpu": 275.28, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S28M00", "exit_code": 0, "elapsed_wall": 555.4225454998668, "stop_reason": null, "cpu": 286.51, "rss_gb": 4.818}
+{"module": "AstraSquares.Exact.Pack28.S108M01", "exit_code": -15, "elapsed_wall": 600.2180785830133, "stop_reason": "module time limit"}
+{"module": "AstraSquares.Exact.Pack28.S137M02", "exit_code": -15, "elapsed_wall": 600.9498253329657, "stop_reason": "module time limit"}
+{"module": "AstraSquares.Exact.Pack28.S26M00", "exit_code": -15, "elapsed_wall": 600.5208748748992, "stop_reason": "module time limit"}
+{"module": "AstraSquares.Exact.Pack28.S96M01", "exit_code": 0, "elapsed_wall": 988.4032615828328, "stop_reason": null, "cpu": 385.82, "rss_gb": 4.86}
+{"module": "AstraSquares.Exact.Pack28.S32M01", "exit_code": 0, "elapsed_wall": 965.2484957079869, "stop_reason": null, "cpu": 374.49, "rss_gb": 4.889}
+{"module": "AstraSquares.Exact.Pack28.S106M01", "exit_code": 0, "elapsed_wall": 655.4872558750212, "stop_reason": null, "cpu": 314.7, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S54M00", "exit_code": 0, "elapsed_wall": 339.1907273330726, "stop_reason": null, "cpu": 250.69, "rss_gb": 4.753}
+{"module": "AstraSquares.Exact.Pack28.S72M00", "exit_code": 0, "elapsed_wall": 329.27674600016326, "stop_reason": null, "cpu": 247.82, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S139M00", "exit_code": 0, "elapsed_wall": 334.20191370905377, "stop_reason": null, "cpu": 250.75, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S49M00", "exit_code": 0, "elapsed_wall": 337.33411391614936, "stop_reason": null, "cpu": 248.96, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S123M01", "exit_code": 0, "elapsed_wall": 356.0159090408124, "stop_reason": null, "cpu": 258.0, "rss_gb": 4.884}
+{"module": "AstraSquares.Exact.Pack28.S143M01", "exit_code": 0, "elapsed_wall": 347.8454806669615, "stop_reason": null, "cpu": 253.5, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S125M00", "exit_code": 0, "elapsed_wall": 352.8561159169767, "stop_reason": null, "cpu": 254.27, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S11M01", "exit_code": 0, "elapsed_wall": 355.72712637507357, "stop_reason": null, "cpu": 255.0, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S119M01", "exit_code": 0, "elapsed_wall": 357.92239312501624, "stop_reason": null, "cpu": 255.4, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S68M00", "exit_code": 0, "elapsed_wall": 372.00441691698506, "stop_reason": null, "cpu": 261.04, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S41M00", "exit_code": 0, "elapsed_wall": 422.6383330000099, "stop_reason": null, "cpu": 270.11, "rss_gb": 4.75}
+{"module": "AstraSquares.Exact.Pack28.S1M01", "exit_code": 0, "elapsed_wall": 439.72378174983896, "stop_reason": null, "cpu": 270.87, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S6M00", "exit_code": 0, "elapsed_wall": 327.55978545802645, "stop_reason": null, "cpu": 245.92, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S121M01", "exit_code": 0, "elapsed_wall": 233.94375637499616, "stop_reason": null, "cpu": 226.9, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S128M01", "exit_code": 0, "elapsed_wall": 230.96378224994987, "stop_reason": null, "cpu": 223.09, "rss_gb": 4.889}
+{"module": "AstraSquares.Exact.Pack28.S14M01", "exit_code": 0, "elapsed_wall": 231.9463691250421, "stop_reason": null, "cpu": 223.93, "rss_gb": 4.901}
+{"module": "AstraSquares.Exact.Pack28.S105M01", "exit_code": 0, "elapsed_wall": 220.97869325010106, "stop_reason": null, "cpu": 212.18, "rss_gb": 4.856}
+{"module": "AstraSquares.Exact.Pack28.S130M01", "exit_code": 0, "elapsed_wall": 216.95868145907298, "stop_reason": null, "cpu": 207.8, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S6M01", "exit_code": 0, "elapsed_wall": 226.91266783396713, "stop_reason": null, "cpu": 219.48, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S144M01", "exit_code": 0, "elapsed_wall": 234.96807916695252, "stop_reason": null, "cpu": 228.23, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S134M00", "exit_code": 0, "elapsed_wall": 241.0727719590068, "stop_reason": null, "cpu": 228.5, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S135M00", "exit_code": 0, "elapsed_wall": 245.06694741686806, "stop_reason": null, "cpu": 229.8, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S1M00", "exit_code": 0, "elapsed_wall": 239.01334045897238, "stop_reason": null, "cpu": 228.62, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S165M00", "exit_code": 0, "elapsed_wall": 226.9580046250485, "stop_reason": null, "cpu": 218.11, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S164M00", "exit_code": 0, "elapsed_wall": 248.02899174997583, "stop_reason": null, "cpu": 235.42, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S120M01", "exit_code": 0, "elapsed_wall": 232.98706299997866, "stop_reason": null, "cpu": 224.51, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S28M01", "exit_code": 0, "elapsed_wall": 271.4336614168715, "stop_reason": null, "cpu": 235.89, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S17M00", "exit_code": 0, "elapsed_wall": 332.19416054105386, "stop_reason": null, "cpu": 256.92, "rss_gb": 4.815}
+{"module": "AstraSquares.Exact.Pack28.S33M00", "exit_code": 0, "elapsed_wall": 386.7752553750761, "stop_reason": null, "cpu": 270.48, "rss_gb": 4.818}
+{"module": "AstraSquares.Exact.Pack28.S86M00", "exit_code": 0, "elapsed_wall": 374.8113447499927, "stop_reason": null, "cpu": 265.63, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S63M00", "exit_code": 0, "elapsed_wall": 351.55431545781903, "stop_reason": null, "cpu": 260.36, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S21M00", "exit_code": 0, "elapsed_wall": 365.739240875002, "stop_reason": null, "cpu": 266.56, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S159M01", "exit_code": 0, "elapsed_wall": 368.6530411669519, "stop_reason": null, "cpu": 263.25, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S114M00", "exit_code": 0, "elapsed_wall": 374.67621266585775, "stop_reason": null, "cpu": 265.6, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S101M00", "exit_code": 0, "elapsed_wall": 372.69057416706346, "stop_reason": null, "cpu": 266.75, "rss_gb": 4.816}
+{"module": "AstraSquares.Exact.Pack28.S53M00", "exit_code": 0, "elapsed_wall": 376.6829726670403, "stop_reason": null, "cpu": 270.28, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S5M01", "exit_code": 0, "elapsed_wall": 338.89647341682576, "stop_reason": null, "cpu": 255.77, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S160M00", "exit_code": 0, "elapsed_wall": 301.15146212489344, "stop_reason": null, "cpu": 240.12, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S111M00", "exit_code": 0, "elapsed_wall": 302.95582729182206, "stop_reason": null, "cpu": 241.08, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S118M00", "exit_code": 0, "elapsed_wall": 296.9671450420283, "stop_reason": null, "cpu": 239.06, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S146M00", "exit_code": 0, "elapsed_wall": 532.6297270420473, "stop_reason": null, "cpu": 294.28, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S23M01", "exit_code": 0, "elapsed_wall": 766.6241854580585, "stop_reason": null, "cpu": 354.8, "rss_gb": 4.917}
+{"module": "AstraSquares.Exact.Pack28.S29M00", "exit_code": 0, "elapsed_wall": 665.5901300411206, "stop_reason": null, "cpu": 337.47, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S14M00", "exit_code": 0, "elapsed_wall": 469.8410152080469, "stop_reason": null, "cpu": 292.85, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S14Join", "exit_code": 0, "elapsed_wall": 17.13294899999164, "stop_reason": null, "cpu": 11.91, "rss_gb": 3.549}
+{"module": "AstraSquares.Exact.Pack28.S16M01", "exit_code": 0, "elapsed_wall": 384.70150016690604, "stop_reason": null, "cpu": 269.38, "rss_gb": 4.812}
+{"module": "AstraSquares.Exact.Pack28.S141M02", "exit_code": 0, "elapsed_wall": 385.73723512515426, "stop_reason": null, "cpu": 274.91, "rss_gb": 4.923}
+{"module": "AstraSquares.Exact.Pack28.S93M00", "exit_code": 0, "elapsed_wall": 352.52543066604994, "stop_reason": null, "cpu": 260.04, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S107M01", "exit_code": 0, "elapsed_wall": 338.6828445000574, "stop_reason": null, "cpu": 255.75, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S102M00", "exit_code": 0, "elapsed_wall": 340.0470512921456, "stop_reason": null, "cpu": 267.46, "rss_gb": 4.777}
+{"module": "AstraSquares.Exact.Pack28.S157M00", "exit_code": 0, "elapsed_wall": 364.9698208339978, "stop_reason": null, "cpu": 270.27, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S157M01", "exit_code": 0, "elapsed_wall": 400.04913512500934, "stop_reason": null, "cpu": 279.51, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S89M00", "exit_code": 0, "elapsed_wall": 385.1341834580526, "stop_reason": null, "cpu": 276.66, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S36M00", "exit_code": 0, "elapsed_wall": 359.769238084089, "stop_reason": null, "cpu": 253.76, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S25M01", "exit_code": 0, "elapsed_wall": 361.40962479193695, "stop_reason": null, "cpu": 256.5, "rss_gb": 4.885}
+{"module": "AstraSquares.Exact.Pack28.S167M01", "exit_code": 0, "elapsed_wall": 324.91018354101107, "stop_reason": null, "cpu": 242.94, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S127M01", "exit_code": 0, "elapsed_wall": 327.4918571668677, "stop_reason": null, "cpu": 242.26, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S70M00", "exit_code": 0, "elapsed_wall": 314.490829291055, "stop_reason": null, "cpu": 239.6, "rss_gb": 4.754}
+{"module": "AstraSquares.Exact.Pack28.S66M00", "exit_code": 0, "elapsed_wall": 304.3781512079295, "stop_reason": null, "cpu": 237.01, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S120M00", "exit_code": 0, "elapsed_wall": 302.45852666697465, "stop_reason": null, "cpu": 236.94, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S46M02", "exit_code": 0, "elapsed_wall": 316.6694336249493, "stop_reason": null, "cpu": 248.43, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S161M00", "exit_code": 0, "elapsed_wall": 313.35288891592063, "stop_reason": null, "cpu": 249.18, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S141M00", "exit_code": 0, "elapsed_wall": 324.49083495908417, "stop_reason": null, "cpu": 261.14, "rss_gb": 4.814}
+{"module": "AstraSquares.Exact.Pack28.S153M01", "exit_code": 0, "elapsed_wall": 294.9821764170192, "stop_reason": null, "cpu": 236.59, "rss_gb": 4.816}
+{"module": "AstraSquares.Exact.Pack28.S104M00", "exit_code": 0, "elapsed_wall": 290.0164745419752, "stop_reason": null, "cpu": 233.06, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S111M01", "exit_code": 0, "elapsed_wall": 320.311812417116, "stop_reason": null, "cpu": 258.57, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S50M00", "exit_code": 0, "elapsed_wall": 335.043725958094, "stop_reason": null, "cpu": 260.89, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S85M00", "exit_code": 0, "elapsed_wall": 336.7259609999601, "stop_reason": null, "cpu": 243.23, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S82M00", "exit_code": 0, "elapsed_wall": 358.5000519580208, "stop_reason": null, "cpu": 251.47, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S94M01", "exit_code": 0, "elapsed_wall": 337.71914625004865, "stop_reason": null, "cpu": 243.01, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S99M01", "exit_code": 0, "elapsed_wall": 310.3328959578648, "stop_reason": null, "cpu": 240.54, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S151M01", "exit_code": 0, "elapsed_wall": 298.13309858297, "stop_reason": null, "cpu": 234.21, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S83M00", "exit_code": 0, "elapsed_wall": 301.37875858391635, "stop_reason": null, "cpu": 235.85, "rss_gb": 4.851}
+{"module": "AstraSquares.Exact.Pack28.S133M00", "exit_code": 0, "elapsed_wall": 302.2998121250421, "stop_reason": null, "cpu": 236.87, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S160M01", "exit_code": 0, "elapsed_wall": 302.4307728752028, "stop_reason": null, "cpu": 233.65, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S27M00", "exit_code": 0, "elapsed_wall": 311.6028387499973, "stop_reason": null, "cpu": 239.03, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S23M00", "exit_code": 0, "elapsed_wall": 308.1797264998313, "stop_reason": null, "cpu": 241.16, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S115M00", "exit_code": 0, "elapsed_wall": 301.38114970899187, "stop_reason": null, "cpu": 236.61, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S126M01", "exit_code": 0, "elapsed_wall": 299.52819316694513, "stop_reason": null, "cpu": 236.23, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S85M01", "exit_code": 0, "elapsed_wall": 299.14798070816323, "stop_reason": null, "cpu": 236.98, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S57M00", "exit_code": 0, "elapsed_wall": 300.3955478752032, "stop_reason": null, "cpu": 235.53, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S52M00", "exit_code": 0, "elapsed_wall": 301.19221891718917, "stop_reason": null, "cpu": 237.23, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S9M00", "exit_code": 0, "elapsed_wall": 301.180699583143, "stop_reason": null, "cpu": 238.01, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S79M00", "exit_code": 0, "elapsed_wall": 301.2626764171291, "stop_reason": null, "cpu": 237.6, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S15M00", "exit_code": 0, "elapsed_wall": 308.24265520786867, "stop_reason": null, "cpu": 241.61, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S140M00", "exit_code": 0, "elapsed_wall": 298.1007467918098, "stop_reason": null, "cpu": 233.52, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S17M01", "exit_code": 0, "elapsed_wall": 303.2328368751332, "stop_reason": null, "cpu": 237.75, "rss_gb": 4.92}
+{"module": "AstraSquares.Exact.Pack28.S81M00", "exit_code": 0, "elapsed_wall": 294.30503945820965, "stop_reason": null, "cpu": 232.41, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S88M00", "exit_code": 0, "elapsed_wall": 305.35221562488005, "stop_reason": null, "cpu": 242.01, "rss_gb": 4.855}
+{"module": "AstraSquares.Exact.Pack28.S103M01", "exit_code": 0, "elapsed_wall": 303.0348345830571, "stop_reason": null, "cpu": 238.98, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S77M01", "exit_code": 0, "elapsed_wall": 299.14788187481463, "stop_reason": null, "cpu": 235.8, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S69M00", "exit_code": 0, "elapsed_wall": 304.39846245897934, "stop_reason": null, "cpu": 235.01, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S39M00", "exit_code": 0, "elapsed_wall": 315.7221690409351, "stop_reason": null, "cpu": 239.93, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S97M00", "exit_code": 0, "elapsed_wall": 315.66562445880845, "stop_reason": null, "cpu": 237.62, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S127M00", "exit_code": 0, "elapsed_wall": 297.21729345805943, "stop_reason": null, "cpu": 235.33, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S65M00", "exit_code": 0, "elapsed_wall": 311.4615602910053, "stop_reason": null, "cpu": 243.08, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S140M01", "exit_code": 0, "elapsed_wall": 308.81539237499237, "stop_reason": null, "cpu": 239.87, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S163M00", "exit_code": 0, "elapsed_wall": 302.2741042501293, "stop_reason": null, "cpu": 236.45, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S71M00", "exit_code": 0, "elapsed_wall": 293.27438637497835, "stop_reason": null, "cpu": 233.2, "rss_gb": 4.762}
+{"module": "AstraSquares.Exact.Pack28.S119M00", "exit_code": 0, "elapsed_wall": 295.9709272091277, "stop_reason": null, "cpu": 233.22, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S44M01", "exit_code": 0, "elapsed_wall": 293.0830014999956, "stop_reason": null, "cpu": 232.94, "rss_gb": 4.855}
+{"module": "AstraSquares.Exact.Pack28.S164M02", "exit_code": 0, "elapsed_wall": 304.57326937490143, "stop_reason": null, "cpu": 242.55, "rss_gb": 4.856}
+{"module": "AstraSquares.Exact.Pack28.S133M01", "exit_code": 0, "elapsed_wall": 295.34013387490995, "stop_reason": null, "cpu": 234.25, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S39M01", "exit_code": 0, "elapsed_wall": 296.2239146248903, "stop_reason": null, "cpu": 235.12, "rss_gb": 4.851}
+{"module": "AstraSquares.Exact.Pack28.S98M00", "exit_code": 0, "elapsed_wall": 300.3518417919986, "stop_reason": null, "cpu": 235.62, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S41M01", "exit_code": 0, "elapsed_wall": 291.0201364168897, "stop_reason": null, "cpu": 230.08, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S22M00", "exit_code": 0, "elapsed_wall": 305.37932020798326, "stop_reason": null, "cpu": 237.2, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S110M00", "exit_code": 0, "elapsed_wall": 294.37301658303477, "stop_reason": null, "cpu": 232.6, "rss_gb": 4.75}
+{"module": "AstraSquares.Exact.Pack28.S162M00", "exit_code": 0, "elapsed_wall": 300.3961264579557, "stop_reason": null, "cpu": 234.36, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S137M00", "exit_code": 0, "elapsed_wall": 328.58992533385754, "stop_reason": null, "cpu": 244.46, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S84M01", "exit_code": 0, "elapsed_wall": 342.82841212511994, "stop_reason": null, "cpu": 235.54, "rss_gb": 4.885}
+{"module": "AstraSquares.Exact.Pack28.S147M00", "exit_code": 0, "elapsed_wall": 341.1116083331872, "stop_reason": null, "cpu": 236.59, "rss_gb": 4.816}
+{"module": "AstraSquares.Exact.Pack28.S33M01", "exit_code": 0, "elapsed_wall": 353.9414729999844, "stop_reason": null, "cpu": 238.03, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S166M00", "exit_code": 0, "elapsed_wall": 327.4791832079645, "stop_reason": null, "cpu": 226.2, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S18M01", "exit_code": 0, "elapsed_wall": 249.54817779082805, "stop_reason": null, "cpu": 214.56, "rss_gb": 4.89}
+{"module": "AstraSquares.Exact.Pack28.S163M01", "exit_code": 0, "elapsed_wall": 230.026685167104, "stop_reason": null, "cpu": 216.36, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S149M00", "exit_code": 0, "elapsed_wall": 253.20580862509087, "stop_reason": null, "cpu": 213.79, "rss_gb": 4.75}
+{"module": "AstraSquares.Exact.Pack28.S86M01", "exit_code": 0, "elapsed_wall": 261.4191866670735, "stop_reason": null, "cpu": 210.44, "rss_gb": 4.851}
+{"module": "AstraSquares.Exact.Pack28.S88M01", "exit_code": 0, "elapsed_wall": 265.81986058386974, "stop_reason": null, "cpu": 214.49, "rss_gb": 4.854}
+{"module": "AstraSquares.Exact.Pack28.S109M00", "exit_code": 0, "elapsed_wall": 246.65933600021526, "stop_reason": null, "cpu": 201.33, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S165M01", "exit_code": 0, "elapsed_wall": 232.6063616659958, "stop_reason": null, "cpu": 194.79, "rss_gb": 4.788}
+{"module": "AstraSquares.Exact.Pack28.S109M01", "exit_code": 0, "elapsed_wall": 243.75949974986725, "stop_reason": null, "cpu": 198.67, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S87M01", "exit_code": 0, "elapsed_wall": 239.73652895912528, "stop_reason": null, "cpu": 199.51, "rss_gb": 4.811}
+{"module": "AstraSquares.Exact.Pack28.S75M00", "exit_code": 0, "elapsed_wall": 238.63300895807333, "stop_reason": null, "cpu": 199.47, "rss_gb": 4.921}
+{"module": "AstraSquares.Exact.Pack28.S75Join", "exit_code": 0, "elapsed_wall": 12.09903166606091, "stop_reason": null, "cpu": 9.39, "rss_gb": 3.557}
+{"module": "AstraSquares.Exact.Pack28.S134M01", "exit_code": 0, "elapsed_wall": 239.60562600009143, "stop_reason": null, "cpu": 202.44, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S61M00", "exit_code": 0, "elapsed_wall": 247.8359418748878, "stop_reason": null, "cpu": 203.22, "rss_gb": 4.754}
+{"module": "AstraSquares.Exact.Pack28.S40M00", "exit_code": 0, "elapsed_wall": 249.8947102080565, "stop_reason": null, "cpu": 205.89, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S80M00", "exit_code": 0, "elapsed_wall": 252.7785387088079, "stop_reason": null, "cpu": 205.93, "rss_gb": 4.749}
+{"module": "AstraSquares.Exact.Pack28.S10M00", "exit_code": 0, "elapsed_wall": 259.0166786669288, "stop_reason": null, "cpu": 210.55, "rss_gb": 4.818}
+{"module": "AstraSquares.Exact.Pack28.S96M00", "exit_code": 0, "elapsed_wall": 259.0309037088882, "stop_reason": null, "cpu": 212.21, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S96Join", "exit_code": 0, "elapsed_wall": 12.103304124902934, "stop_reason": null, "cpu": 10.23, "rss_gb": 3.558}
+{"module": "AstraSquares.Exact.Pack28.S91M00", "exit_code": 0, "elapsed_wall": 263.86052095796913, "stop_reason": null, "cpu": 211.97, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S151M00", "exit_code": 0, "elapsed_wall": 252.7365898329299, "stop_reason": null, "cpu": 208.85, "rss_gb": 4.817}
+{"module": "AstraSquares.Exact.Pack28.S35M01", "exit_code": 0, "elapsed_wall": 263.6481802922208, "stop_reason": null, "cpu": 209.24, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S19M00", "exit_code": 0, "elapsed_wall": 259.857273416128, "stop_reason": null, "cpu": 214.27, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S149M01", "exit_code": 0, "elapsed_wall": 251.77882516686805, "stop_reason": null, "cpu": 206.62, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S45M00", "exit_code": 0, "elapsed_wall": 251.8892670001369, "stop_reason": null, "cpu": 209.06, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S115M01", "exit_code": 0, "elapsed_wall": 251.95321491686627, "stop_reason": null, "cpu": 209.35, "rss_gb": 4.822}
+{"module": "AstraSquares.Exact.Pack28.S116M00", "exit_code": 0, "elapsed_wall": 251.00011445884593, "stop_reason": null, "cpu": 206.82, "rss_gb": 4.75}
+{"module": "AstraSquares.Exact.Pack28.S131M00", "exit_code": 0, "elapsed_wall": 251.7762273750268, "stop_reason": null, "cpu": 207.75, "rss_gb": 4.884}
+{"module": "AstraSquares.Exact.Pack28.S83M01", "exit_code": 0, "elapsed_wall": 255.97643129201606, "stop_reason": null, "cpu": 211.65, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S83Join", "exit_code": 0, "elapsed_wall": 11.101301665883511, "stop_reason": null, "cpu": 9.22, "rss_gb": 3.55}
+{"module": "AstraSquares.Exact.Pack28.S18M00", "exit_code": 0, "elapsed_wall": 262.7876922090072, "stop_reason": null, "cpu": 214.42, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S3M00", "exit_code": 0, "elapsed_wall": 252.75441691605374, "stop_reason": null, "cpu": 212.59, "rss_gb": 4.816}
+{"module": "AstraSquares.Exact.Pack28.S5M00", "exit_code": 0, "elapsed_wall": 255.82564262486994, "stop_reason": null, "cpu": 212.5, "rss_gb": 4.786}
+{"module": "AstraSquares.Exact.Pack28.S7M00", "exit_code": 0, "elapsed_wall": 250.65506283310242, "stop_reason": null, "cpu": 209.85, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S11M00", "exit_code": 0, "elapsed_wall": 253.69510229188018, "stop_reason": null, "cpu": 214.05, "rss_gb": 4.782}
+{"module": "AstraSquares.Exact.Pack28.S113M00", "exit_code": 0, "elapsed_wall": 246.62603220785968, "stop_reason": null, "cpu": 212.02, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S125M01", "exit_code": 0, "elapsed_wall": 243.58046483295038, "stop_reason": null, "cpu": 209.26, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S143M00", "exit_code": 0, "elapsed_wall": 240.6026450828649, "stop_reason": null, "cpu": 207.15, "rss_gb": 4.751}
+{"module": "AstraSquares.Exact.Pack28.S9M01", "exit_code": 0, "elapsed_wall": 257.7098306659609, "stop_reason": null, "cpu": 210.46, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S113M01", "exit_code": 0, "elapsed_wall": 248.64601500006393, "stop_reason": null, "cpu": 211.24, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S46M01", "exit_code": 0, "elapsed_wall": 267.83848979207687, "stop_reason": null, "cpu": 220.55, "rss_gb": 4.855}
+{"module": "AstraSquares.Exact.Pack28.S2M01", "exit_code": 0, "elapsed_wall": 255.82070679194294, "stop_reason": null, "cpu": 210.01, "rss_gb": 4.823}
+{"module": "AstraSquares.Exact.Pack28.S87M00", "exit_code": 0, "elapsed_wall": 240.60162399988621, "stop_reason": null, "cpu": 207.46, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S77M00", "exit_code": 0, "elapsed_wall": 239.44152254215442, "stop_reason": null, "cpu": 208.0, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S74M00", "exit_code": 0, "elapsed_wall": 246.71524154185317, "stop_reason": null, "cpu": 208.98, "rss_gb": 4.783}
+{"module": "AstraSquares.Exact.Pack28.S34M01", "exit_code": 0, "elapsed_wall": 245.7142016668804, "stop_reason": null, "cpu": 210.57, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S130M00", "exit_code": 0, "elapsed_wall": 238.54802787513472, "stop_reason": null, "cpu": 209.76, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S158M01", "exit_code": 0, "elapsed_wall": 232.52337041590363, "stop_reason": null, "cpu": 204.9, "rss_gb": 4.753}
+{"module": "AstraSquares.Exact.Pack28.S45M01", "exit_code": 0, "elapsed_wall": 249.77334545901977, "stop_reason": null, "cpu": 210.53, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S129M01", "exit_code": 0, "elapsed_wall": 244.74433808284812, "stop_reason": null, "cpu": 211.04, "rss_gb": 4.852}
+{"module": "AstraSquares.Exact.Pack28.S145M01", "exit_code": 0, "elapsed_wall": 250.70340100000612, "stop_reason": null, "cpu": 211.69, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S145M00", "exit_code": 0, "elapsed_wall": 247.84352937503718, "stop_reason": null, "cpu": 208.54, "rss_gb": 4.818}
+{"module": "AstraSquares.Exact.Pack28.S56M00", "exit_code": 0, "elapsed_wall": 245.80449916701764, "stop_reason": null, "cpu": 213.97, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S95M01", "exit_code": 0, "elapsed_wall": 257.65780995809473, "stop_reason": null, "cpu": 217.37, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S76M01", "exit_code": 0, "elapsed_wall": 252.74072333285585, "stop_reason": null, "cpu": 212.41, "rss_gb": 4.888}
+{"module": "AstraSquares.Exact.Pack28.S162M01", "exit_code": 0, "elapsed_wall": 241.6942169580143, "stop_reason": null, "cpu": 210.15, "rss_gb": 4.787}
+{"module": "AstraSquares.Exact.Pack28.S132M01", "exit_code": 0, "elapsed_wall": 244.70188662502915, "stop_reason": null, "cpu": 210.67, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S30M01", "exit_code": 0, "elapsed_wall": 241.6002170839347, "stop_reason": null, "cpu": 208.75, "rss_gb": 4.822}
+{"module": "AstraSquares.Exact.Pack28.S146M01", "exit_code": 0, "elapsed_wall": 240.70363641693257, "stop_reason": null, "cpu": 209.73, "rss_gb": 4.886}
+{"module": "AstraSquares.Exact.Pack28.S37M00", "exit_code": 0, "elapsed_wall": 248.70167466602288, "stop_reason": null, "cpu": 212.6, "rss_gb": 4.818}
+{"module": "AstraSquares.Exact.Pack28.S135M01", "exit_code": 0, "elapsed_wall": 253.63990495819598, "stop_reason": null, "cpu": 214.19, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S64M00", "exit_code": 0, "elapsed_wall": 246.72004670812748, "stop_reason": null, "cpu": 208.5, "rss_gb": 4.788}
+{"module": "AstraSquares.Exact.Pack28.S38M00", "exit_code": 0, "elapsed_wall": 239.59793699998409, "stop_reason": null, "cpu": 212.27, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S20M01", "exit_code": 0, "elapsed_wall": 240.6217605411075, "stop_reason": null, "cpu": 213.37, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S48M01", "exit_code": 0, "elapsed_wall": 228.54162233299576, "stop_reason": null, "cpu": 211.04, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S158M00", "exit_code": 0, "elapsed_wall": 228.59932333393954, "stop_reason": null, "cpu": 212.02, "rss_gb": 4.816}
+{"module": "AstraSquares.Exact.Pack28.S16M00", "exit_code": 0, "elapsed_wall": 249.56676283315755, "stop_reason": null, "cpu": 217.16, "rss_gb": 4.753}
+{"module": "AstraSquares.Exact.Pack28.S81M01", "exit_code": 0, "elapsed_wall": 244.49040345917456, "stop_reason": null, "cpu": 212.44, "rss_gb": 4.855}
+{"module": "AstraSquares.Exact.Pack28.S142M00", "exit_code": 0, "elapsed_wall": 240.48701258399524, "stop_reason": null, "cpu": 209.83, "rss_gb": 4.815}
+{"module": "AstraSquares.Exact.Pack28.S122M01", "exit_code": 0, "elapsed_wall": 248.55482283281162, "stop_reason": null, "cpu": 213.39, "rss_gb": 4.889}
+{"module": "AstraSquares.Exact.Pack28.S152M00", "exit_code": 0, "elapsed_wall": 242.6618804167956, "stop_reason": null, "cpu": 211.55, "rss_gb": 4.822}
+{"module": "AstraSquares.Exact.Pack28.S116M01", "exit_code": 0, "elapsed_wall": 240.57354683289304, "stop_reason": null, "cpu": 210.82, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S93M01", "exit_code": 0, "elapsed_wall": 245.69844229100272, "stop_reason": null, "cpu": 212.78, "rss_gb": 4.845}
+{"module": "AstraSquares.Exact.Pack28.S93Join", "exit_code": 0, "elapsed_wall": 15.09162912494503, "stop_reason": null, "cpu": 10.33, "rss_gb": 3.558}
+{"module": "AstraSquares.Exact.Pack28.S47M01", "exit_code": 0, "elapsed_wall": 239.67814179183915, "stop_reason": null, "cpu": 211.57, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S122M00", "exit_code": 0, "elapsed_wall": 225.56190641690046, "stop_reason": null, "cpu": 212.28, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S114M01", "exit_code": 0, "elapsed_wall": 217.56807800009847, "stop_reason": null, "cpu": 210.77, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S34M00", "exit_code": 0, "elapsed_wall": 223.38989270897582, "stop_reason": null, "cpu": 207.97, "rss_gb": 4.784}
+{"module": "AstraSquares.Exact.Pack28.S47M00", "exit_code": 0, "elapsed_wall": 219.39916970790364, "stop_reason": null, "cpu": 206.85, "rss_gb": 4.752}
+{"module": "AstraSquares.Exact.Pack28.S13M00", "exit_code": 0, "elapsed_wall": 222.54556966712698, "stop_reason": null, "cpu": 215.21, "rss_gb": 4.821}
+{"module": "AstraSquares.Exact.Pack28.S121M00", "exit_code": 0, "elapsed_wall": 227.5252412080299, "stop_reason": null, "cpu": 212.36, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S121Join", "exit_code": 0, "elapsed_wall": 13.095340291038156, "stop_reason": null, "cpu": 11.06, "rss_gb": 3.554}
+{"module": "AstraSquares.Exact.Pack28.S31M01", "exit_code": 0, "elapsed_wall": 221.4566958330106, "stop_reason": null, "cpu": 208.14, "rss_gb": 4.788}
+{"module": "AstraSquares.Exact.Pack28.S46M00", "exit_code": 0, "elapsed_wall": 247.59682100010104, "stop_reason": null, "cpu": 220.27, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S36M01", "exit_code": 0, "elapsed_wall": 228.62101337499917, "stop_reason": null, "cpu": 212.45, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S155M02", "exit_code": 0, "elapsed_wall": 227.51187974982895, "stop_reason": null, "cpu": 220.14, "rss_gb": 4.887}
+{"module": "AstraSquares.Exact.Pack28.S110M01", "exit_code": 0, "elapsed_wall": 230.60664062504657, "stop_reason": null, "cpu": 217.99, "rss_gb": 4.853}
+{"module": "AstraSquares.Exact.Pack28.S82M01", "exit_code": 0, "elapsed_wall": 233.5039797499776, "stop_reason": null, "cpu": 222.07, "rss_gb": 4.89}
+{"module": "AstraSquares.Exact.Pack28.S76M00", "exit_code": 0, "elapsed_wall": 221.37524191709235, "stop_reason": null, "cpu": 211.17, "rss_gb": 4.82}
+{"module": "AstraSquares.Exact.Pack28.S123M00", "exit_code": 0, "elapsed_wall": 217.28429983300157, "stop_reason": null, "cpu": 211.29, "rss_gb": 4.785}
+{"module": "AstraSquares.Exact.Pack28.S137M01", "exit_code": 0, "elapsed_wall": 231.61990549997427, "stop_reason": null, "cpu": 222.68, "rss_gb": 4.837}
+{"module": "AstraSquares.Exact.Pack28.S95M00", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S139M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S15M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S15Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S101M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S101Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S19M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S19Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S100M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S100Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S112M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S112Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S74M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S74Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S13M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S13Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S92M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S92Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S80M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S80Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S73M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S73Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S61M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S61Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S167M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S167Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S60M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S60Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S72M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S72Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S70M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S70Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S90M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S90Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S59M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S59Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S66M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S66Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S91M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S91Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S71M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S71Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S67M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S67Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S69M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S69Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S58M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S58Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S79M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S79Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S165M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S150M00", "exit_code": 0, "elapsed_wall": 212.35094662522897, "stop_reason": null, "cpu": 206.5, "rss_gb": 4.819}
+{"module": "AstraSquares.Exact.Pack28.S165Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S89M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S88M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S89Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S88Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S78M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S57M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S78Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S57Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S68M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S63M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S68Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S63Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S56M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S65M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S56Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S65Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S64M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S54M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S64Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S54Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S52M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S166M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S52Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S166Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S53M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S47M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S53Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S47Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S49M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S50M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S49Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S50Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S48M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S62M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S48Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S62Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S55M01", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S157M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S55Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S157Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S42M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S45M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S42Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S45Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S12M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S159M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S12Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S159Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S160M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S156M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S160Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S156Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S119M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S163M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S119Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S163Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S162M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S43M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S162Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S43Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S161M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S44M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S161Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S44Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S34M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S158M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S34Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S158Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S41M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S36M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S41Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S36Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S10M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S140M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S10Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S140Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S152M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S9M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S152Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S9Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S35M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S150M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S35Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S154M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S154Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S139M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S139Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S46M03", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S46Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S11M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S11Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S31M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S31Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S40M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S40Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S39M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S39Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S1M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S1Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S138M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S138Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S149M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S149Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S148M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S148Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S151M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S151Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S27M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S27Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S38M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S38Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S153M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S153Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S127M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S127Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S8M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S8Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S132M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S132Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S30M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S30Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S143M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S143Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S117M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S117Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S136M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S136Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S115M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S115Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S135M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S135Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S32M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S32Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S144M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S144Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S116M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S116Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S33M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S33Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S145M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S150Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S145Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S7M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S25M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S7Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S25Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S164M03", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S5M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S164Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S5Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S134M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S106M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S134Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S106Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S118M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S133M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S118Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S133Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S26M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S29M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S2M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S29Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S2Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S131M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S23M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S131Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S23Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S37M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S125M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S37Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S125Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S146M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S111M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S146Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S111Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S124M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S109M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S124Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S109Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S87M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S142M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S87Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S142Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S126M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S110M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S126Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S110Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S147M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S6M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S147Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S6Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S113M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S18M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S113Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S18Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S141M03", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S24M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S141Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S24Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S22M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S130M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S22Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S130Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S105M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S108M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S105Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S86M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S155M03", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S86Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S155Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S16M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S97M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S16Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S97Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S104M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S114M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S104Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S114Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S17M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S129M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S17Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S129Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S120M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S20M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S120Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S20Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S99M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S98M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S99Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S98Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S28M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S123M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S28Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S123Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S84M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S4M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S84Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S4Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S77M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S107M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S77Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S107Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S85M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S81M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S85Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S81Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S21M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S103M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S21Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S103Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S3M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S122M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S3Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S122Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S82M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S94M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S82Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S94Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S76M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S95M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S76Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S95Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S102M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S128M02", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S102Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+{"module": "AstraSquares.Exact.Pack28.S128Join", "exit_code": 0, "elapsed_wall": 0, "stop_reason": null, "skipped": "already built"}
+done 848 failed ['AstraSquares.Exact.Pack28.All', 'AstraSquares.Exact.Pack28.S108Join', 'AstraSquares.Exact.Pack28.S108M01', 'AstraSquares.Exact.Pack28.S137Join', 'AstraSquares.Exact.Pack28.S137M02', 'AstraSquares.Exact.Pack28.S26Join', 'AstraSquares.Exact.Pack28.S26M00', 'AstraSquares.TenExactly']

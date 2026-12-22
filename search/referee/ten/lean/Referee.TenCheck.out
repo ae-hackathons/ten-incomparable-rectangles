@@ -1,0 +1,44 @@
+def AstraSquares.TenTilesFrom29 : Prop :=
+∀ (n : ℕ),
+  29 ≤ n →
+    ∃ (T : Finset AstraMath.Incomparable.Box), AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+AstraSquares.ten_tiles_from_29 : ∀ (n : ℕ),
+  29 ≤ n →
+    ∃ (T : Finset AstraMath.Incomparable.Box), AstraMath.Incomparable.IsIncomparableTilingIn ![n, n, 1] T ∧ T.card = 10
+AstraSquares.tenTilesFrom29_proved : AstraSquares.TenTilesFrom29
+'AstraSquares.ten_tiles_from_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.tenTilesFrom29_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'referee_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'referee_ten'' depends on axioms: [propext, Classical.choice, Quot.sound]
+def AstraMath.Incomparable.IsIncomparableTilingIn : AstraMath.Incomparable.Cell →
+  Finset AstraMath.Incomparable.Box → Prop :=
+fun (d : AstraMath.Incomparable.Cell) (T : Finset AstraMath.Incomparable.Box) =>
+  2 ≤ T.card ∧
+    (∀ B ∈ T, B.Inside d) ∧
+      (∀ A ∈ T, ∀ B ∈ T, A ≠ B → AstraMath.Incomparable.Incomparable A B) ∧
+        (∀ A ∈ T, ∀ B ∈ T, A ≠ B → A.Disjoint B) ∧
+          ∀ (p : AstraMath.Incomparable.Cell), (∀ (i : Fin 3), p i < d i) → ∃ B ∈ T, B.Contains p
+def AstraMath.Incomparable.Incomparable : AstraMath.Incomparable.Box → AstraMath.Incomparable.Box → Prop :=
+fun (A B : AstraMath.Incomparable.Box) => ¬AstraMath.Incomparable.Fits A B ∧ ¬AstraMath.Incomparable.Fits B A
+def AstraMath.Incomparable.Fits : AstraMath.Incomparable.Box → AstraMath.Incomparable.Box → Prop :=
+fun (A B : AstraMath.Incomparable.Box) => ∃ (σ : Equiv.Perm (Fin 3)), ∀ (i : Fin 3), A.side i ≤ B.side (σ i)
+def AstraMath.Incomparable.Box.Inside : AstraMath.Incomparable.Box → AstraMath.Incomparable.Cell → Prop :=
+fun (B : AstraMath.Incomparable.Box) (d : AstraMath.Incomparable.Cell) =>
+  ∀ (i : Fin 3), 0 < B.side i ∧ B.corner i + B.side i ≤ d i
+def AstraMath.Incomparable.Box.Contains : AstraMath.Incomparable.Box → AstraMath.Incomparable.Cell → Prop :=
+fun (B : AstraMath.Incomparable.Box) (p : AstraMath.Incomparable.Cell) =>
+  ∀ (i : Fin 3), B.corner i ≤ p i ∧ p i < B.corner i + B.side i
+def AstraMath.Incomparable.Box.Disjoint : AstraMath.Incomparable.Box → AstraMath.Incomparable.Box → Prop :=
+fun (A B : AstraMath.Incomparable.Box) => ∀ (p : AstraMath.Incomparable.Cell), ¬(A.Contains p ∧ B.Contains p)
+def AstraMath.Incomparable.Box.side : AstraMath.Incomparable.Box → AstraMath.Incomparable.Cell :=
+fun (B : AstraMath.Incomparable.Box) => ![B.a, B.b, B.c]
+def AstraMath.Incomparable.Box.corner : AstraMath.Incomparable.Box → AstraMath.Incomparable.Cell :=
+fun (B : AstraMath.Incomparable.Box) => ![B.x, B.y, B.z]
+10
+10
+10
+exit 0
+sampled_peak_footprint_mb=365
+        7.81 real         1.21 user         3.51 sys
+          3463217152  maximum resident set size
+           590699360  peak memory footprint

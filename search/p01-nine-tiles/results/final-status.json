@@ -1,0 +1,31 @@
+{
+  "finished_utc": "2026-12-21T04:06:35.259493+00:00",
+  "positive_theorem": "AstraSquares.nine_tiles_from_28",
+  "positive_domain": "all natural n >= 28",
+  "N0": 28,
+  "finite_exceptions": [],
+  "lean_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_required_boundary_checks_pass": true,
+  "canonical_comparisons": {
+    "PASS": 201,
+    "FAIL": 0,
+    "INCOMPLETE": 1
+  },
+  "incomplete_comparison": "direct n=28 exact-nine traversal with all optional pruning disabled; full shape-set alternatives completed",
+  "external_negative_range": [
+    1,
+    27
+  ],
+  "negative_half_proved_in_lean": false,
+  "blind_statement_reviews": {
+    "Astra": "not performed",
+    "Claude": "not performed"
+  },
+  "referee_acceptance": "not performed",
+  "all_search_processes_exited": true,
+  "frozen_defs_sha256": "be0d3874c85540325b1c96535bdfaf4393ea71680406640b2f3f5908abb3ffb5"
+}

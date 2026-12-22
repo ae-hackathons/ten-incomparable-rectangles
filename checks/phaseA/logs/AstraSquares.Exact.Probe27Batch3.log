@@ -1,0 +1,4 @@
+'AstraSquares.Exact.probe27_child8' depends on axioms: [propext, Classical.choice]
+'AstraSquares.Exact.probe27_child9' depends on axioms: [propext, Classical.choice]
+'AstraSquares.Exact.probe27_child10' depends on axioms: [propext, Classical.choice]
+'AstraSquares.Exact.probe27_child11' depends on axioms: [propext, Classical.choice]

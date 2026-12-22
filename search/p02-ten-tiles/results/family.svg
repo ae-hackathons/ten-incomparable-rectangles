@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="960" height="520" fill="white"/>
+<text x="30" y="48" font-family="sans-serif" font-size="18">n = 34</text>
+<rect x="30.00" y="448.24" width="400.00" height="11.76" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="230.00" y="457.62" text-anchor="middle" font-family="sans-serif" font-size="9">1x34</text>
+<rect x="30.00" y="60.00" width="23.53" height="388.24" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="41.76" y="259.12" text-anchor="middle" font-family="sans-serif" font-size="12" transform="rotate(-90 41.76 254.12)">2x33</text>
+<rect x="53.53" y="401.18" width="317.65" height="47.06" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="212.35" y="429.71" text-anchor="middle" font-family="sans-serif" font-size="12">4x27</text>
+<rect x="53.53" y="60.00" width="35.29" height="341.18" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="71.18" y="235.59" text-anchor="middle" font-family="sans-serif" font-size="12" transform="rotate(-90 71.18 230.59)">3x29</text>
+<rect x="88.82" y="295.29" width="211.76" height="105.88" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="194.71" y="353.24" text-anchor="middle" font-family="sans-serif" font-size="12">9x18</text>
+<rect x="88.82" y="60.00" width="94.12" height="235.29" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="135.88" y="182.65" text-anchor="middle" font-family="sans-serif" font-size="12">8x20</text>
+<rect x="182.94" y="142.35" width="117.65" height="152.94" fill="#e9c46a" stroke="#222" stroke-width="1"/>
+<text x="241.76" y="223.82" text-anchor="middle" font-family="sans-serif" font-size="12">10x13</text>
+<rect x="182.94" y="60.00" width="247.06" height="82.35" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="306.47" y="106.18" text-anchor="middle" font-family="sans-serif" font-size="12">7x21</text>
+<rect x="300.59" y="142.35" width="70.59" height="258.82" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="335.88" y="276.76" text-anchor="middle" font-family="sans-serif" font-size="12">6x22</text>
+<rect x="371.18" y="142.35" width="58.82" height="305.88" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="400.59" y="300.29" text-anchor="middle" font-family="sans-serif" font-size="12">5x26</text>
+<text x="510" y="48" font-family="sans-serif" font-size="18">n = 44</text>
+<rect x="510.00" y="450.91" width="400.00" height="9.09" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="710.00" y="458.95" text-anchor="middle" font-family="sans-serif" font-size="9">1x44</text>
+<rect x="510.00" y="60.00" width="18.18" height="390.91" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="519.09" y="260.45" text-anchor="middle" font-family="sans-serif" font-size="12" transform="rotate(-90 519.09 255.45)">2x43</text>
+<rect x="528.18" y="414.55" width="336.36" height="36.36" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="696.36" y="437.73" text-anchor="middle" font-family="sans-serif" font-size="12">4x37</text>
+<rect x="528.18" y="60.00" width="27.27" height="354.55" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="541.82" y="242.27" text-anchor="middle" font-family="sans-serif" font-size="12" transform="rotate(-90 541.82 237.27)">3x39</text>
+<rect x="555.45" y="332.73" width="254.55" height="81.82" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="682.73" y="378.64" text-anchor="middle" font-family="sans-serif" font-size="12">9x28</text>
+<rect x="555.45" y="60.00" width="72.73" height="272.73" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="591.82" y="201.36" text-anchor="middle" font-family="sans-serif" font-size="12">8x30</text>
+<rect x="628.18" y="123.64" width="181.82" height="209.09" fill="#e9c46a" stroke="#222" stroke-width="1"/>
+<text x="719.09" y="233.18" text-anchor="middle" font-family="sans-serif" font-size="12">20x23</text>
+<rect x="628.18" y="60.00" width="281.82" height="63.64" fill="#8ecae6" stroke="#222" stroke-width="1"/>
+<text x="769.09" y="96.82" text-anchor="middle" font-family="sans-serif" font-size="12">7x31</text>
+<rect x="810.00" y="123.64" width="54.55" height="290.91" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="837.27" y="274.09" text-anchor="middle" font-family="sans-serif" font-size="12">6x32</text>
+<rect x="864.55" y="123.64" width="45.45" height="327.27" fill="#b7e4c7" stroke="#222" stroke-width="1"/>
+<text x="887.27" y="292.27" text-anchor="middle" font-family="sans-serif" font-size="12">5x36</text>
+<rect x="30" y="485" width="16" height="16" fill="#e9c46a" stroke="#222"/>
+<text x="52" y="498" font-family="sans-serif" font-size="14">central: grows in both directions</text>
+<rect x="330" y="485" width="16" height="16" fill="#8ecae6" stroke="#222"/>
+<text x="352" y="498" font-family="sans-serif" font-size="14">grows in width</text>
+<rect x="630" y="485" width="16" height="16" fill="#b7e4c7" stroke="#222"/>
+<text x="652" y="498" font-family="sans-serif" font-size="14">grows in height</text>
+</svg>

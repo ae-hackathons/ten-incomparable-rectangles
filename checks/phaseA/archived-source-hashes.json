@@ -1,0 +1,187 @@
+[
+  {
+    "original": "lean-squares/AstraSquares/Exact/CandidateKernel28.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/CandidateKernel28.lean",
+    "sha256": "5e6f70f3190d439a7e8527d0a63dab1bf44302554e46609642fc732a160bf2f6"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/CandidateKernel28Split.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/CandidateKernel28Split.lean",
+    "sha256": "6526dfd1e585ef522de756bd80494c554fd61d7f0056ed5abfe8ec82ba1e2dd9"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L20.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L20.lean",
+    "sha256": "bd98d42b840c89a109f0ceff451e02a12dfa718c85b5effae9266532d3799282"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L21.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L21.lean",
+    "sha256": "1c4dd626b570de7dcea1504690a6a45d74a629f725cd8f67e8d0bea28469bded"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L22.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L22.lean",
+    "sha256": "e5390083b06035443edcc82b5b5b47600001f77935a65df230e972d6e0eaa279"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L23.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L23.lean",
+    "sha256": "60401c83fa7b94f5088f6026df84239249f11b45242297cce1789df3ce259cf5"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L24.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L24.lean",
+    "sha256": "399faa4403570390eb447e527ffaa746c618e9504f51bbf6fd1bd2eb80c76b70"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L25.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L25.lean",
+    "sha256": "b9a6fe390c857852bb049fd6c94babb7da666d3ee86bc2a783c59274a8fa6008"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L26.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L26.lean",
+    "sha256": "7243f45819b95459b9162156f3672793dc07d00e3d8be82bf0c71fc52b145d78"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L27.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L27.lean",
+    "sha256": "1c673ba0087f7cf499f636c33ad163df69e95ae9e64ebccd6d730da9eddc425f"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Candidate28L28.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Candidate28L28.lean",
+    "sha256": "ed19dda7a92879ee6e225ba1d5be796e817671d2d9f9b31199487dcc3c4fbb83"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27.lean",
+    "sha256": "89c71be99455deb99b5d90a6ced768543b6ecf50bd800e115bd74b5eeeebb3ae"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child0.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child0.lean",
+    "sha256": "8fb2d42e838a700e7a24c700483d18502f04f2b62ec578c48de578e4db3ee300"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child1.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child1.lean",
+    "sha256": "6495e22136660769f49105281d9afe82a323ca8b7ddaf608081dd7ea62442a20"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child10.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child10.lean",
+    "sha256": "84fc64d333ffea5794bd8dcb4d58bf39ae40917330630d6e46758dca641b0db3"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child11.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child11.lean",
+    "sha256": "cd549f5bdfe7b84584f08401b88af7e5ddcb017d22698a6c50428b612bfe6479"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child12.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child12.lean",
+    "sha256": "ffe10f6d444a5c100e5f8b21e1fb9ab46a199df2bcd5786972171204b6554ff3"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child13.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child13.lean",
+    "sha256": "d74715f24aedce4e07f8fc7e9e34ed0c738cc341c74e82d1341d4668dcef9137"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child14.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child14.lean",
+    "sha256": "802887aad2a6ece8e23a5635fac512023bad6b86adb906d36da622e0b16fd44a"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child15.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child15.lean",
+    "sha256": "e79620cfdd812ca3342f60c355aa70768f7b77276b4d238c0f401714a68ba867"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child2.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child2.lean",
+    "sha256": "662fba747aeeb54e9dbd640eecdbf12ea038ed89358d01f5b70109c58689359c"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child3.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child3.lean",
+    "sha256": "960e2610ca9070f05c64c9903aa1f27c3fbceba1bf92201a90d5b5d22190a6ee"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child4.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child4.lean",
+    "sha256": "6dd0412209379b4c036ab03f56ccb91ba60b1dc6894bb5d99beefe90a6301946"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child5.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child5.lean",
+    "sha256": "0f1a93bdc45152d47a0408ab87a99a20385cba60dff11a63232feee7b62205eb"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child6.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child6.lean",
+    "sha256": "7da44dbcc1f13723c5331551c40942b59daa3e6c946a3077f771711807df3c6e"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child7.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child7.lean",
+    "sha256": "2dda4395f592a51f12acea6c6eb341d23a1e16fb3820eaf9e420c7f4b40e7976"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child8.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child8.lean",
+    "sha256": "5993c421f53fe0431dcb525c506f1568eb4b444e157cc2399bc509fefe5b3cf5"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe27Child9.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe27Child9.lean",
+    "sha256": "3bc4e89f5a8d7405d8d4ba596ad9ef85307e9d1f6bf15a9fc5f3728f042af7bc"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Child0.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Child0.lean",
+    "sha256": "955e97e98f8ba1866a7427aa6cbd615a1f53c0475822ac1f4bb101f4e3c0c445"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Child1.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Child1.lean",
+    "sha256": "7e62d833cadc61a207d7993fa1b701599ae4836220bc64f6b2a3547cab3bb97c"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Child2.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Child2.lean",
+    "sha256": "31e67dbf066d39584586efc8f4c44eb680ee53d0c3ca9228d66743cf63df39ff"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Child3.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Child3.lean",
+    "sha256": "de87c9b037ca9b1832ed839ca015e628af811489333d120332ac441397442b07"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Child4.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Child4.lean",
+    "sha256": "77b4b1a24fd44a44902faeb3c1caac5c03e1be12697a5a0fda30bd51608ee18a"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Batch0.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Batch0.lean",
+    "sha256": "ee3c89c27ef07b8f61e696d7f002690d6264b47a786f3cac3636f79aba133161"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Probe28Join.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Probe28Join.lean",
+    "sha256": "b532f059be543ec2ba9ddc646e9d3858be90152bbb77acc744541c7943da1ac4"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/Mutations.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/Mutations.lean",
+    "sha256": "43059c4d51ca2f075dada99b8a9067886cba0ff0423365308722822d296c3e91"
+  },
+  {
+    "original": "lean-squares/AstraSquares/Exact/CandidateExpand28.lean",
+    "archived": "directions/incomparable-squares/pilots/p03-exact-thresholds/results/phaseA/optional-attempts/CandidateExpand28.lean",
+    "sha256": "7fbdead4632211537efd538766a90090b23e9d1d7888ff625f50f58f5f886a88"
+  }
+]

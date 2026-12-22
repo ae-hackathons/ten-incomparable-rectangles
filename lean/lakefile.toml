@@ -1,0 +1,14 @@
+name = "AstraSquares"
+defaultTargets = ["AstraSquares"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "AstraSquares"
+
+[[lean_lib]]
+name = "AstraMath"
+globs = ["AstraMath.Incomparable.AnchorSplit", "AstraMath.Incomparable.AnchoredMask", "AstraMath.Incomparable.Bitmask", "AstraMath.Incomparable.Check", "AstraMath.Incomparable.Defs", "AstraMath.Incomparable.Packing", "AstraMath.Incomparable.Prefix", "AstraMath.Incomparable.Pruned", "AstraMath.Incomparable.PrunedShapes", "AstraMath.Incomparable.ShapeSearch", "AstraMath.Incomparable.Shapes", "AstraMath.Incomparable.Sharding"]

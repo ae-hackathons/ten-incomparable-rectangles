@@ -1,0 +1,27 @@
+{
+  "name": "stair-complete-k7-30",
+  "cmd": [
+    "src/staircase",
+    "30",
+    "--exactly-k",
+    "7",
+    "--seconds",
+    "300"
+  ],
+  "rc": 0,
+  "seconds": 116.14009024994448,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "n": 30,
+      "k": 7,
+      "symmetry": 1,
+      "nodes": 661489045,
+      "shape_sets": 235848,
+      "tilings": 0,
+      "seconds": 115.9882,
+      "status": "done"
+    }
+  ]
+}

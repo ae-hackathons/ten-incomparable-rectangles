@@ -1,0 +1,27 @@
+{
+  "name": "stair-34-k7",
+  "cmd": [
+    "src/staircase",
+    "34",
+    "--seconds",
+    "120",
+    "--exactly-k",
+    "7"
+  ],
+  "rc": 3,
+  "seconds": 120.30713808303699,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "n": 34,
+      "k": 7,
+      "symmetry": 1,
+      "nodes": 701276160,
+      "shape_sets": 224982,
+      "tilings": 0,
+      "seconds": 120.00007,
+      "status": "incomplete"
+    }
+  ]
+}

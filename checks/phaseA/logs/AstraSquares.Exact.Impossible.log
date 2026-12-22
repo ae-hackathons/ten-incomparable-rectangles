@@ -1,0 +1,2 @@
+'AstraSquares.Exact.impossible' depends on axioms: [propext, Classical.choice]
+'AstraSquares.Exact.impossible_witness' depends on axioms: [propext, Classical.choice]

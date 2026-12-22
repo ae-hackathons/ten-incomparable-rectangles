@@ -1,0 +1,31 @@
+{
+ "P": 12000,
+ "budget": 50000,
+ "side27_cost": 9957,
+ "nodes": 45,
+ "leaves": 39,
+ "splits": 6,
+ "max_leaf_cost": 10252,
+ "modules": [
+  {
+   "module": "AstraSquares.Exact.Cand.C28M00",
+   "cost": 47984,
+   "theorems": 6
+  },
+  {
+   "module": "AstraSquares.Exact.Cand.C28M01",
+   "cost": 48497,
+   "theorems": 11
+  },
+  {
+   "module": "AstraSquares.Exact.Cand.C28M02",
+   "cost": 43727,
+   "theorems": 8
+  },
+  {
+   "module": "AstraSquares.Exact.Cand.C28M03",
+   "cost": 49884,
+   "theorems": 14
+  }
+ ]
+}

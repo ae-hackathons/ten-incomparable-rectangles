@@ -1,0 +1,8 @@
+AstraMath/Incomparable/Defs.lean:33:4: warning: The namespace `Incomparable` is duplicated in the declaration `AstraMath.Incomparable.Incomparable`.
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+exit 0
+sampled_peak_rss_kb=1280
+        5.44 real         1.35 user         3.07 sys
+          3563618304  maximum resident set size
+           594500328  peak memory footprint

@@ -1,0 +1,28 @@
+{
+  "command": [
+    "taskpolicy",
+    "-b",
+    "nice",
+    "-n",
+    "15",
+    "src/incomp",
+    "--dim",
+    "2",
+    "30",
+    "30",
+    "--exactly-k",
+    "10",
+    "--first",
+    "--seconds",
+    "600"
+  ],
+  "binary_sha256": "4989e79c72998a5bd5334e52cac286545fdcb7418f5290bdb5f7f01c8e683ac8",
+  "cap_seconds": 660,
+  "started_utc": "2026-12-21T05:29:47.170652+00:00",
+  "elapsed_seconds": 324.5740450830199,
+  "status": 0,
+  "tilings_by_piece_count": {
+    "10": 1
+  },
+  "summaries": []
+}

@@ -1,0 +1,2 @@
+'AstraSquares.Exact.chooseCandidates_eq_firstLevel' depends on axioms: [propext, Quot.sound]
+'AstraSquares.Exact.chooseCandidates_split' depends on axioms: [propext, Quot.sound]

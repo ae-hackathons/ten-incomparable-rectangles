@@ -1,0 +1,7 @@
+'AstraSquares.Exact.maskOr_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.boxMask_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.cellIndex_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.cellIndex_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.contains_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.boxMask_at_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.boxMask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

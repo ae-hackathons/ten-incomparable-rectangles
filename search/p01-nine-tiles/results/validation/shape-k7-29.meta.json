@@ -1,0 +1,41 @@
+{
+  "name": "shape-k7-29",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "29",
+    "29",
+    "--shape-set-first",
+    "--no-volume-prune",
+    "--seconds",
+    "300",
+    "--exactly-k",
+    "7"
+  ],
+  "rc": 0,
+  "seconds": 209.03593354090117,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        29,
+        29,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 0,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 441211591,
+      "tilings": 0,
+      "volume_prunes": 0,
+      "shape_sets": 271381,
+      "seconds": 208.650676,
+      "nodes_per_second": 2114594.59,
+      "status": "done"
+    }
+  ]
+}

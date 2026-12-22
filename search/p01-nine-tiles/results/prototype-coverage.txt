@@ -1,0 +1,5 @@
+The first successful symbolic coverage proof was checked on 2026-12-20 before 21:33 Rio (within the first hour of Lean work).
+The Family compilation at that point reported:
+'AstraSquares.family_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Other declarations in that intermediate compilation still had errors; only the coverage prototype is claimed here.
+The final Family.log supersedes the intermediate compilation for the full theorem.

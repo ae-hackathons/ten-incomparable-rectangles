@@ -1,0 +1,2 @@
+'AstraSquares.Exact.rejectionBridge_of_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.packingSearch_of_tiling' depends on axioms: [propext, Classical.choice, Quot.sound]

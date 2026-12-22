@@ -1,0 +1,3 @@
+nice: setpriority: Operation not permitted
+       52.10 real         1.45 user         3.46 sys
+time: sysctl kern.clockrate: Operation not permitted

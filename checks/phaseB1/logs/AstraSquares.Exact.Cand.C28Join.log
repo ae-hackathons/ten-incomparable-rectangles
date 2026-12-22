@@ -1,0 +1,1 @@
+'AstraSquares.Exact.candidates_28_10' depends on axioms: [propext, Quot.sound]

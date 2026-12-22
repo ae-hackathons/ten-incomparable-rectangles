@@ -1,0 +1,40 @@
+{
+  "name": "first9-32",
+  "cmd": [
+    "src/incomp",
+    "--dim",
+    "2",
+    "32",
+    "32",
+    "--seconds",
+    "90",
+    "--exactly-k",
+    "9",
+    "--first"
+  ],
+  "rc": 3,
+  "seconds": 90.13343012495898,
+  "counts": {},
+  "stats": [
+    {
+      "type": "stats",
+      "dimension": 2,
+      "container": [
+        32,
+        32,
+        1
+      ],
+      "symmetry": 1,
+      "volume_prune": 1,
+      "fit_prune": 1,
+      "mutant": 0,
+      "nodes": 122531840,
+      "tilings": 0,
+      "volume_prunes": 99361060,
+      "shape_sets": 0,
+      "seconds": 90.01691,
+      "nodes_per_second": 1361209.13,
+      "status": "incomplete"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+'AstraSquares.Exact.no_tiling_of_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.no_ten_tiles_lt_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.no_ten_tiles_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.no_ten_tiles_le_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.no_ten_tiles_28_of_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.ten_tiles_exactly_of_packing28' depends on axioms: [propext, Classical.choice, Quot.sound]

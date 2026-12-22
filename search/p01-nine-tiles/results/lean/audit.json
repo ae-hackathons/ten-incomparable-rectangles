@@ -1,0 +1,25 @@
+{
+  "frozen_defs_sha256": "be0d3874c85540325b1c96535bdfaf4393ea71680406640b2f3f5908abb3ffb5",
+  "axioms": {
+    "AstraSquares.fits_box_iff": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.planar_tiling_iff": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.tiling_has_planar_preimage": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.geometric_box_iff": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.family_card": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.family_covers": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.family_inside": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.family_disjoint": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.family_incomparable": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.family_is_tiling": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.nine_tiles_from_28": "propext, Classical.choice, Quot.sound",
+    "AstraSquares.nineTilesFrom28_proved": "propext, Classical.choice, Quot.sound"
+  },
+  "source_hashes": {
+    "AstraSquares/Family.lean": "a7c4f6eb7a40f8522c337bb8857c79ab606b9eb0413427f722cb59ad56243749",
+    "AstraSquares/Smoke.lean": "27b3eb13f82657f2d2726be4aa3564d1fc6ed2e0b78e4fb94ce9678389780001",
+    "AstraSquares/Statement.lean": "290e985f7dbb261db3a3e3e4c70e0586a8e64c921d5046f830e0f5ff8ba6e1f7",
+    "AstraSquares/Geometry.lean": "28b76ff23f4ed1078d961dec8c71a06f62676236b7a3477802690d53a73cd073",
+    "AstraSquares/Bridge.lean": "e56e66df72227aedeb31a76ffe275e9e3059c68715997efa344e65ce6dae8251",
+    "AstraSquares/Audit.lean": "e7a5d5e82d1733983693b28c5d776c4909b999aa5c725fa5ef246fc23da49a79"
+  }
+}

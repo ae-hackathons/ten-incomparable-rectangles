@@ -1,0 +1,13 @@
+{
+  "AstraSquares/Audit.lean": "e7a5d5e82d1733983693b28c5d776c4909b999aa5c725fa5ef246fc23da49a79",
+  "AstraSquares/Bridge.lean": "e56e66df72227aedeb31a76ffe275e9e3059c68715997efa344e65ce6dae8251",
+  "AstraSquares/Family.lean": "a7c4f6eb7a40f8522c337bb8857c79ab606b9eb0413427f722cb59ad56243749",
+  "AstraSquares/Geometry.lean": "28b76ff23f4ed1078d961dec8c71a06f62676236b7a3477802690d53a73cd073",
+  "AstraSquares/Smoke.lean": "27b3eb13f82657f2d2726be4aa3564d1fc6ed2e0b78e4fb94ce9678389780001",
+  "AstraSquares/Statement.lean": "290e985f7dbb261db3a3e3e4c70e0586a8e64c921d5046f830e0f5ff8ba6e1f7",
+  "AstraSquares.lean": "2e030ce1c1facba703fa508e7f722473e0581dd70f15cd7d12fae1ac6c14de25",
+  "AstraMath/Incomparable/Defs.lean": "be0d3874c85540325b1c96535bdfaf4393ea71680406640b2f3f5908abb3ffb5",
+  "lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+  "lakefile.toml": "239d0a43d2cf0c65dd757e0e191713b0f390904832856ea199acc466ca02a45d",
+  "lake-manifest.json": "f58356de528f90a55959b7d5f593178e1daa693a4e12e12e6eb2bcd398b3290c"
+}

@@ -1,0 +1,6 @@
+widen tile: ['area', 'cover not exact', '2 comparable ordered pairs']
+unchanged: []
+shape change: ['outside (18, 17, 12, 12)', 'area']
+wrong n: ['area', 'cover not exact']
+family mutated: ['outside (13, 27, 21, 8)', 'area', '2 comparable ordered pairs']
+family at n=33 (t=-1): ['2 comparable ordered pairs']

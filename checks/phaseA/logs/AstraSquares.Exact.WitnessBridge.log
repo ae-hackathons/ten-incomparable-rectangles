@@ -1,0 +1,5 @@
+'AstraSquares.Exact.witness29_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.witness30_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.witness31_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.witness32_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AstraSquares.Exact.witness33_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]

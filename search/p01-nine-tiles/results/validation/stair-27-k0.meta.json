@@ -1,0 +1,27 @@
+{
+  "name": "stair-27-k0",
+  "cmd": [
+    "src/staircase",
+    "27",
+    "--seconds",
+    "120"
+  ],
+  "rc": 3,
+  "seconds": 120.97892204183154,
+  "counts": {
+    "8": 8
+  },
+  "stats": [
+    {
+      "type": "stats",
+      "n": 27,
+      "k": 0,
+      "symmetry": 1,
+      "nodes": 486555648,
+      "shape_sets": 99312,
+      "tilings": 8,
+      "seconds": 120.00435,
+      "status": "incomplete"
+    }
+  ]
+}

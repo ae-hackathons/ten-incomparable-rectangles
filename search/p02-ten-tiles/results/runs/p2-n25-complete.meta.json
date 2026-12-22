@@ -1,0 +1,44 @@
+{
+  "command": [
+    "taskpolicy",
+    "-b",
+    "nice",
+    "-n",
+    "15",
+    "src/recheck",
+    "25",
+    "25",
+    "1",
+    "--print",
+    "--max-seconds",
+    "1700"
+  ],
+  "binary_sha256": "c3508cb3b779dc7bb8b505ece636dbef0abe31235541f35f509a433564b09b4e",
+  "cap_seconds": 1800,
+  "started_utc": "2026-12-21T05:53:46.705809+00:00",
+  "elapsed_seconds": 16.059324707835913,
+  "status": 0,
+  "tilings_by_piece_count": {},
+  "summaries": [
+    {
+      "type": "summary",
+      "dims": [
+        25,
+        25,
+        1
+      ],
+      "mutate": 0,
+      "audit": 0,
+      "job": -1,
+      "shapes": 325,
+      "nodes": 14955152,
+      "solutions": 0,
+      "seconds": 15.951,
+      "complete": true,
+      "stopped_at_first": false,
+      "timed_out": false,
+      "no_volume_prune": 0,
+      "tie_last": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "taskpolicy",
+    "-b",
+    "nice",
+    "-n",
+    "15",
+    "lake",
+    "build",
+    "AstraSquares.TenStatement"
+  ],
+  "cwd": "~/Library/Mobile Documents/com~apple~CloudDocs/Contracts/ae_studio/hackaton/2026-12-astra-6-3-math-hackathon/smallest-incomparable-cube/code/astra-open-problem/lean-squares",
+  "seconds": 46.032845417037606,
+  "status": 0,
+  "peak_rss_mb_sampled": 1733.8,
+  "source_sha256": "a9be3e4a240c379d7c21977313d63cf4845065c5f56e7e827d82e69a549c1fde"
+}
